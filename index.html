@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QualityOps 2026 · Calidad de Software, QA IA y AppSec | corporate.fenix.ninja</title>
+  <meta name="description" content="Plataforma ejecutiva de QualityOps, QA asistido por IA, AppSec, DORA, matriz RACI, OWASP IA y trazabilidad inalterable en corporate.fenix.ninja." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://qualityops.corporate.fenix.ninja/" />
+  <meta property="og:title" content="QualityOps 2026 · corporate.fenix.ninja" />
+  <link rel="icon" type="image/png" href="src/logo_unicorn-bg.png" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.cdnfonts.com/css/ethnocentric" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css?v=20261217a" />
+</head>
+
+<body>
+  <!-- Tooltip flotante global para gráficos SVG -->
+  <div id="tooltip" role="tooltip" aria-hidden="true"></div>
+
+  <!-- CABECERA FIJA -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-3">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2.5 border-b border-slate-100">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center font-extrabold text-sm font-mono-num shrink-0">
+            QO
+          </div>
+          <div>
+            <h1 class="text-sm sm:text-base lg:text-lg font-extrabold tracking-wider"><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:#F25C1F;box-shadow:0 0 10px #F25C1F;margin-right:8px;"></span>QUALITYOPS <span style="color:#F25C1F">//</span> CORPORATE.FENIX.NINJA</h1>
+            <p class="text-[11px] text-slate-500 hidden sm:block">
+              Telemetría ejecutiva, AppSec, QA asistido por IA y gobernanza para equipos de ingeniería
+            </p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 self-end sm:self-auto">
+          <button id="btn-reset-all" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:bg-rose-50 hover:text-[#DC2626] hover:border-rose-200 text-[11px] font-semibold text-slate-600 transition-colors whitespace-nowrap">
+            Reiniciar mis datos
+          </button>
+        </div>
+      </div>
+
+      <!-- Navegación horizontal por 7 pestañas -->
+      <nav class="flex items-center gap-1 overflow-x-auto no-scrollbar" role="tablist" aria-label="Secciones principales">
+        <button class="nav-tab active px-3 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-[#2563EB]" data-tab="panorama" role="tab" aria-selected="true">1. Panorama 2026</button>
+        <button class="nav-tab px-3 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-[#2563EB]" data-tab="qa" role="tab" aria-selected="false">2. QA y Testing IA</button>
+        <button class="nav-tab px-3 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-[#2563EB]" data-tab="appsec" role="tab" aria-selected="false">3. Seguridad y AppSec</button>
+        <button class="nav-tab px-3 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-[#2563EB]" data-tab="convergencia" role="tab" aria-selected="false">4. Convergencia QualityOps</button>
+        <button class="nav-tab px-3 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-[#2563EB]" data-tab="labs" role="tab" aria-selected="false">5. Laboratorios y Calculadoras</button>
+        <button class="nav-tab px-3 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-[#2563EB]" data-tab="gobernanza" role="tab" aria-selected="false">6. Gobernanza y Auditoría IA</button>
+        <button class="nav-tab px-3 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-[#2563EB]" data-tab="prompts" role="tab" aria-selected="false">7. Prompts, Conceptos y Quiz</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6">
+
+    <!-- =========================================================
+         PESTAÑA 1: PANORAMA 2026
+         ========================================================= -->
+    <section id="tab-panorama" class="tab-panel active space-y-6">
+      <div class="qops-audio-slot" data-audio-tab="panorama"></div>
+      <!-- Hero ejecutivo -->
+      <div class="card p-6 sm:p-8 bg-gradient-to-br from-white via-white to-blue-50/60">
+        <div class="max-w-4xl">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight leading-tight">
+            Pulso de Calidad de Software y QualityOps 2026
+          </h2>
+          <p class="mt-2.5 text-sm sm:text-base text-slate-600 leading-relaxed">
+            Radiografía de 3.825 profesionales de QA, seguridad, desarrollo e ingeniería junto a marcos operativos, simuladores y controles para escalar software asistido por IA.
+          </p>
+        </div>
+
+        <!-- 6 KPI Cards -->
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <button data-goto="qa" class="kpi-jump text-left p-4 rounded-xl border border-slate-200 bg-white hover:border-[#059669] transition-all">
+            <div class="text-2xl sm:text-3xl font-extrabold font-mono-num text-[#059669]">53%</div>
+            <div class="text-xs font-bold text-slate-900 mt-1">Código generado o asistido por IA</div>
+            <div class="text-[11px] text-slate-500 mt-0.5">Media estimada por los equipos en 2026</div>
+          </button>
+          <button data-goto="panorama" class="kpi-jump text-left p-4 rounded-xl border border-slate-200 bg-white hover:border-[#2563EB] transition-all">
+            <div class="text-2xl sm:text-3xl font-extrabold font-mono-num text-[#2563EB]">42,8%</div>
+            <div class="text-xs font-bold text-slate-900 mt-1">Despliegan semanalmente o más rápido</div>
+            <div class="text-[11px] text-slate-500 mt-0.5">~43% entre diaria, múltiple/día y semanal</div>
+          </button>
+          <button data-goto="qa" class="kpi-jump text-left p-4 rounded-xl border border-slate-200 bg-white hover:border-[#0D9488] transition-all">
+            <div class="text-2xl sm:text-3xl font-extrabold font-mono-num text-[#0D9488]">57%</div>
+            <div class="text-xs font-bold text-slate-900 mt-1">Pruebas de QA automatizadas</div>
+            <div class="text-[11px] text-slate-500 mt-0.5">Media global; ~43% aún manuales</div>
+          </button>
+          <button data-goto="appsec" class="kpi-jump text-left p-4 rounded-xl border border-slate-200 bg-white hover:border-[#4F46E5] transition-all">
+            <div class="text-2xl sm:text-3xl font-extrabold font-mono-num text-[#4F46E5]">55,7%</div>
+            <div class="text-xs font-bold text-slate-900 mt-1">Pruebas de seguridad automatizadas</div>
+            <div class="text-[11px] text-slate-500 mt-0.5">Media de automatización AppSec</div>
+          </button>
+          <button data-goto="labs" class="kpi-jump text-left p-4 rounded-xl border border-slate-200 bg-white hover:border-[#DC2626] transition-all">
+            <div class="text-2xl sm:text-3xl font-extrabold font-mono-num text-[#DC2626]">51%</div>
+            <div class="text-xs font-bold text-slate-900 mt-1">Verdaderos positivos en seguridad</div>
+            <div class="text-[11px] text-slate-500 mt-0.5">49% de ruido y fatiga de alertas</div>
+          </button>
+          <button data-goto="convergencia" class="kpi-jump text-left p-4 rounded-xl border border-slate-200 bg-white hover:border-[#059669] transition-all">
+            <div class="text-2xl sm:text-3xl font-extrabold font-mono-num text-[#059669]">68%</div>
+            <div class="text-xs font-bold text-slate-900 mt-1">Valoran alinear QA y seguridad</div>
+            <div class="text-[11px] text-slate-500 mt-0.5">34,4% extremadamente + 33,6% valioso</div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Selector de Lente de Rol -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-4 border-b border-slate-100">
+          <div>
+            <h3 class="text-lg font-bold text-slate-900">Lente de Rol Ejecutivo</h3>
+            <p class="text-xs text-slate-500 mt-0.5">Filtra los hallazgos, el riesgo crítico y un plan de 4 tareas según tu responsabilidad.</p>
+          </div>
+          <div id="role-btns" class="flex flex-wrap gap-1.5"></div>
+        </div>
+        <div id="role-panel" class="mt-5 grid grid-cols-1 lg:grid-cols-12 gap-5"></div>
+      </div>
+
+      <!-- Gráfico SVG 1: Waffle Chart 10x10 -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 mb-5">
+          <div>
+            <h3 class="text-lg font-bold text-slate-900">Radiografía Visual 10×10 (Waffle Chart)</h3>
+            <p class="text-xs text-slate-500">Cada casilla representa un 1% exacto de la media global del sector.</p>
+          </div>
+          <div id="waffle-btns" class="flex flex-wrap gap-1.5"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+          <div id="waffle-svg" class="md:col-span-5 flex justify-center"></div>
+          <div id="waffle-text" class="md:col-span-7 p-5 rounded-xl bg-[#F5F7FB] border border-slate-200 space-y-2"></div>
+        </div>
+      </div>
+
+      <!-- Gráficos SVG 2 y 3 -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="card p-5 sm:p-6">
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-1">Cadencia de despliegues</h3>
+          <p class="text-xs text-slate-500 mb-4">¿Con qué frecuencia publica nuevo código tu organización?</p>
+          <div id="svg-cadence"></div>
+        </div>
+        <div class="card p-5 sm:p-6 flex flex-col justify-between">
+          <div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-1">Equilibrio Velocidad vs. Riesgo</h3>
+            <p class="text-xs text-slate-500 mb-4">El 37% prioriza la velocidad frente al 27% que prioriza la gestión del riesgo.</p>
+            <div id="svg-speed-risk"></div>
+          </div>
+          <div class="mt-4 p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-950">
+            <strong>Lectura operativa:</strong> acelerar despliegues sin integrar pruebas continuas y seguridad en CI/CD dispara la deuda de defectos en producción.
+          </div>
+        </div>
+      </div>
+
+      <!-- Gráfico SVG 4: Preparación vs Expectativa 2026 -->
+      <div class="card p-5 sm:p-6">
+        <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-1">Preparación QualityOps 2026 vs. Expectativa de calidad</h3>
+        <p class="text-xs text-slate-500 mb-5">El ~59% se declara solo algo o nada preparado, aunque el 50,3% espera que la calidad mejore este año.</p>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Preparación actual QualityOps</div>
+            <div id="svg-prep"></div>
+          </div>
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Expectativa de calidad del sector (2026)</div>
+            <div id="svg-expect"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gráficos SVG 5 y 6 -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="card p-5 sm:p-6">
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-1">¿Quién decide finalmente el riesgo de release?</h3>
+          <p class="text-xs text-slate-500 mb-4">La responsabilidad está atomizada: nadie tiene un ownership claro por defecto.</p>
+          <div id="svg-owner"></div>
+        </div>
+        <div class="card p-5 sm:p-6">
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-1">Prioridades al lanzar software</h3>
+          <p class="text-xs text-slate-500 mb-4">Máxima prioridad vs. mínima prioridad (valores con «~» son aproximados).</p>
+          <div id="svg-priorities-div"></div>
+        </div>
+      </div>
+
+      <!-- Acordeón Perfil de la muestra (N=3.825) -->
+      <div class="card overflow-hidden">
+        <div class="accordion-item">
+          <button class="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-50 transition-colors">
+            <div>
+              <h3 class="text-base font-bold text-slate-900">Perfil de la muestra (N = 3.825 profesionales)</h3>
+              <p class="text-xs text-slate-500">Tamaño de equipo, región, departamento, seniority e industrias representadas.</p>
+            </div>
+            <span class="accordion-chevron text-slate-400 text-sm">▼</span>
+          </button>
+          <div class="accordion-content border-t border-slate-100">
+            <div id="sample-profile-grid" class="p-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Citas editoriales -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <blockquote class="card p-5 border-l-4 border-l-[#059669]">
+          <p class="text-xs sm:text-sm text-slate-700 italic leading-relaxed">«La calidad ya no es un punto de control final; debe guiar el desarrollo impulsado por IA desde el principio junto con la seguridad.»</p>
+          <footer class="mt-10 border-t">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 text-xs flex flex-col sm:flex-row justify-between gap-3">
+      <div><strong style="color:#F2F2F0;">QualityOps 2026</strong> · <a href="https://corporate.fenix.ninja/" target="_blank" rel="noopener noreferrer" style="color:#F25C1F;text-decoration:none;">corporate.fenix.ninja</a></div>
+      <div>Simuladores y benchmarks orientativos para ingeniería, QA, AppSec y gobierno de IA.</div>
+    </div>
+  </footer>
+        </blockquote>
+        <blockquote class="card p-5 border-l-4 border-l-[#2563EB]">
+          <p class="text-xs sm:text-sm text-slate-700 italic leading-relaxed">«Despliega a la velocidad del testing. Adopta herramientas a la velocidad del cumplimiento normativo.»</p>
+          <footer class="mt-10 border-t">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 text-xs flex flex-col sm:flex-row justify-between gap-3">
+      <div><strong style="color:#F2F2F0;">QualityOps 2026</strong> · <a href="https://corporate.fenix.ninja/" target="_blank" rel="noopener noreferrer" style="color:#F25C1F;text-decoration:none;">corporate.fenix.ninja</a></div>
+      <div>Simuladores y benchmarks orientativos para ingeniería, QA, AppSec y gobierno de IA.</div>
+    </div>
+  </footer>
+        </blockquote>
+        <blockquote class="card p-5 border-l-4 border-l-[#D97706]">
+          <p class="text-xs sm:text-sm text-slate-700 italic leading-relaxed">«La IA muestra lo que falla en QA: si la aplicas sobre una arquitectura inestable, amplifica las grietas del sistema.»</p>
+          <footer class="mt-10 border-t">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 text-xs flex flex-col sm:flex-row justify-between gap-3">
+      <div><strong style="color:#F2F2F0;">QualityOps 2026</strong> · <a href="https://corporate.fenix.ninja/" target="_blank" rel="noopener noreferrer" style="color:#F25C1F;text-decoration:none;">corporate.fenix.ninja</a></div>
+      <div>Simuladores y benchmarks orientativos para ingeniería, QA, AppSec y gobierno de IA.</div>
+    </div>
+  </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PESTAÑA 2: QA Y TESTING IA
+         ========================================================= -->
+    <section id="tab-qa" class="tab-panel space-y-6">
+      <div class="qops-audio-slot" data-audio-tab="qa"></div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="card p-5 sm:p-6">
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-1">Impacto real de pruebas impulsadas por IA</h3>
+          <p class="text-xs text-slate-500 mb-4">Solo el 17,2% reporta mejoras significativas; el 33,2% percibe impacto mixto o negativo.</p>
+          <div id="svg-qa-impact"></div>
+        </div>
+        <div class="card p-5 sm:p-6">
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-1">Aumento de demanda QA por código IA</h3>
+          <p class="text-xs text-slate-500 mb-4">El <strong>61,3%</strong> sufre incrementos moderados (+11%) a dramáticos (+50%).</p>
+          <div id="svg-qa-demand"></div>
+        </div>
+      </div>
+
+      <!-- Selector interactivo: Prioridades / Retos / Satisfacción -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+          <h3 class="text-base sm:text-lg font-bold text-slate-900">Pulso operativo de QA</h3>
+          <div id="qa-switch-btns" class="flex flex-wrap gap-1.5"></div>
+        </div>
+        <div id="svg-qa-switch"></div>
+      </div>
+
+      <!-- Tipos de pruebas + Pirámide vs Trofeo SVG -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 card p-5 sm:p-6">
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-1">Tipos de pruebas realizadas hoy</h3>
+          <p class="text-xs text-slate-500 mb-4">% de selecciones múltiples. El foco sigue en funcionalidad, regresión y E2E.</p>
+          <div id="svg-qa-types"></div>
+        </div>
+        <div class="lg:col-span-5 card p-5 sm:p-6 flex flex-col">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <h3 class="text-base font-bold text-slate-900">Pirámide vs. Trofeo de Testing</h3>
+            <div class="inline-flex p-0.5 bg-slate-100 rounded-lg text-[11px]">
+              <button id="btn-pyr" class="px-2 py-1 rounded-md bg-white font-semibold shadow-sm">Pirámide</button>
+              <button id="btn-tro" class="px-2 py-1 rounded-md text-slate-600 font-semibold">Trofeo</button>
+            </div>
+          </div>
+          <div id="svg-pyramid" class="my-2"></div>
+          <div id="pyramid-tip" class="mt-auto p-3.5 rounded-xl bg-[#F5F7FB] border border-slate-200 text-xs text-slate-700 leading-relaxed">
+            Haz clic en cualquier capa del diagrama para ver cuándo priorizarla en código generado por IA.
+          </div>
+        </div>
+      </div>
+
+      <!-- Integración QA en DevOps -->
+      <div class="card p-5 sm:p-6">
+        <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-1">Integración de QA en pipelines DevOps</h3>
+        <p class="text-xs text-slate-500 mb-4">Solo el <strong>26,6%</strong> reporta integración mayoritaria o total en CI/CD.</p>
+        <div id="svg-qa-devops"></div>
+      </div>
+
+      <!-- Ecosistema de herramientas IA en QA -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+          <div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">Herramientas de IA usadas en QA</h3>
+            <p class="text-xs text-slate-500">Adopción fragmentada: sin estándar dominante.</p>
+          </div>
+          <div id="qa-tool-filters" class="flex flex-wrap gap-1.5"></div>
+        </div>
+        <div id="qa-tools-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5"></div>
+      </div>
+
+      <!-- Barreras + Plantilla QA -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="card p-5 sm:p-6">
+          <h3 class="text-base font-bold text-slate-900 mb-3">Barreras para integrar IA en QA</h3>
+          <div id="svg-qa-barriers"></div>
+        </div>
+        <div class="card p-5 sm:p-6 space-y-5">
+          <div>
+            <h3 class="text-base font-bold text-slate-900 mb-1">Plantilla QA (44,6% infradotada)</h3>
+            <div id="svg-qa-staff"></div>
+          </div>
+          <div class="pt-3 border-t border-slate-100">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Previsión de tamaño a 12 meses</h4>
+            <div id="svg-qa-forecast"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flujo interactivo TDD/BDD/SDD para código IA -->
+      <div class="card p-5 sm:p-6">
+        <h3 class="text-lg font-bold text-slate-900 mb-1">Flujo TDD/BDD + Desarrollo Guiado por Especificaciones (SDD)</h3>
+        <p class="text-xs text-slate-500 mb-4">5 pasos para contener el código generado por IA con calidad verificable desde el diseño.</p>
+        <div id="sdd-steps" class="flex flex-wrap gap-2 mb-4"></div>
+        <div id="sdd-detail" class="grid grid-cols-1 lg:grid-cols-2 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PESTAÑA 3: SEGURIDAD Y APPSEC
+         ========================================================= -->
+    <section id="tab-appsec" class="tab-panel space-y-6">
+      <div class="qops-audio-slot" data-audio-tab="appsec"></div>
+      <!-- Panel de alertas y escasez global -->
+      <div class="card p-5 sm:p-6 bg-gradient-to-r from-white to-indigo-50/50">
+        <h2 class="text-lg sm:text-xl font-bold text-slate-900 mb-4">Contexto económico y brecha de talento en AppSec</h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+          <div class="p-3 rounded-xl bg-white border border-slate-200"><div class="text-xl font-extrabold font-mono-num text-[#DC2626]">38,8%</div><div class="text-[11px] text-slate-600 mt-0.5">Equipos infradotados</div></div>
+          <div class="p-3 rounded-xl bg-white border border-slate-200"><div class="text-xl font-extrabold font-mono-num text-[#4F46E5]">~4,8M</div><div class="text-[11px] text-slate-600 mt-0.5">Vacantes globales</div></div>
+          <div class="p-3 rounded-xl bg-white border border-slate-200"><div class="text-xl font-extrabold font-mono-num text-[#D97706]">+26%</div><div class="text-[11px] text-slate-600 mt-0.5">Escasez interanual</div></div>
+          <div class="p-3 rounded-xl bg-white border border-slate-200"><div class="text-xl font-extrabold font-mono-num text-[#DC2626]">~50%</div><div class="text-[11px] text-slate-600 mt-0.5">Brechas ligadas a falta de personal</div></div>
+          <div class="p-3 rounded-xl bg-white border border-slate-200"><div class="text-xl font-extrabold font-mono-num text-[#0F172A]">+1,76M $</div><div class="text-[11px] text-slate-600 mt-0.5">Sobrecoste medio por brecha</div></div>
+          <div class="p-3 rounded-xl bg-white border border-slate-200"><div class="text-xl font-extrabold font-mono-num text-[#2563EB]">99 días</div><div class="text-[11px] text-slate-600 mt-0.5">Media para cubrir rol cloud/IA</div></div>
+        </div>
+      </div>
+
+      <!-- Selector interactivo AppSec -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+          <h3 class="text-base sm:text-lg font-bold text-slate-900">Prioridades, retos y palancas de mejora</h3>
+          <div id="sec-switch-btns" class="flex flex-wrap gap-1.5"></div>
+        </div>
+        <div id="svg-sec-switch"></div>
+      </div>
+
+      <!-- Pruebas de seguridad + API Zombie / Threat Modeling -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 card p-5 sm:p-6">
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-1">Pruebas de seguridad realizadas hoy</h3>
+          <p class="text-xs text-slate-500 mb-4">% de selecciones múltiples. SAST y APIs lideran; Threat Modeling queda relegado (3,6%).</p>
+          <div id="svg-sec-types"></div>
+        </div>
+        <div class="lg:col-span-5 space-y-4">
+          <div class="card p-5 border-l-4 border-l-[#DC2626]">
+            <h4 class="font-bold text-sm text-slate-900 mb-1.5">El riesgo silencioso: «API Zombie»</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">Endpoints antiguos, deprecados o sin propietario que siguen expuestos en producción sin autenticación actualizada ni monitoreo. Las integraciones con agentes e IA generativa multiplican el número de APIs internas expuestas.</p>
+          </div>
+          <div class="card p-5 border-l-4 border-l-[#4F46E5]">
+            <h4 class="font-bold text-sm text-slate-900 mb-1.5">Threat Modeling (3,6%): la gran palanca infrautilizada</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">Dedicar 30 minutos de modelado STRIDE en diseño previene fallos arquitectónicos (como IDOR, SSRF o exceso de permisos en agentes) mucho antes de escribir la primera línea de código.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- DevSecOps + Satisfacción -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="card p-5 sm:p-6">
+          <h3 class="text-base font-bold text-slate-900 mb-1">Integración DevSecOps en pipelines</h3>
+          <p class="text-xs text-slate-500 mb-4">Solo el <strong>9,0%</strong> tiene herramientas totalmente integradas.</p>
+          <div id="svg-sec-devops"></div>
+        </div>
+        <div class="card p-5 sm:p-6">
+          <h3 class="text-base font-bold text-slate-900 mb-1">Satisfacción con el proceso de seguridad</h3>
+          <p class="text-xs text-slate-500 mb-4">Casi la mitad (48,4%) se declara neutral o insatisfecha.</p>
+          <div id="svg-sec-sat"></div>
+        </div>
+      </div>
+
+      <!-- IA en seguridad + Barreras + Plantilla -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="card p-5 sm:p-6">
+          <h3 class="text-base font-bold text-slate-900 mb-3">Uso de IA en seguridad</h3>
+          <div id="svg-sec-ai"></div>
+        </div>
+        <div class="card p-5 sm:p-6">
+          <h3 class="text-base font-bold text-slate-900 mb-3">Barreras de IA en seguridad</h3>
+          <div id="svg-sec-barriers"></div>
+        </div>
+      </div>
+
+      <div class="card p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div>
+          <h3 class="text-base font-bold text-slate-900 mb-2">Dotación actual de seguridad</h3>
+          <div id="svg-sec-staff"></div>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-slate-900 mb-2">Previsión de plantilla (12 meses)</h3>
+          <div id="svg-sec-forecast"></div>
+        </div>
+      </div>
+
+      <!-- Arquitectura moderna de defensa -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="card p-5">
+          <h4 class="font-bold text-sm text-[#4F46E5] mb-2">Supply Chain: SBOM + SLSA + EPSS</h4>
+          <p class="text-xs text-slate-600 leading-relaxed">Genera SBOM (CycloneDX/SPDX) en cada build, firma artefactos con Sigstore/Cosign y prioriza CVEs por probabilidad real de explotación (<strong>EPSS + catálogo CISA KEV</strong>) en lugar de CVSS puro.</p>
+        </div>
+        <div class="card p-5">
+          <h4 class="font-bold text-sm text-[#2563EB] mb-2">Identidades No Humanas (NHI)</h4>
+          <p class="text-xs text-slate-600 leading-relaxed">Sustituye API keys eternas por tokens efímeros OIDC con alcance mínimo por agente/servicio, rotación automática y auditoría individual de cada invocación.</p>
+        </div>
+        <div class="card p-5">
+          <h4 class="font-bold text-sm text-[#059669] mb-2">Triaje anti-fatiga (&gt;80% señal)</h4>
+          <p class="text-xs text-slate-600 leading-relaxed">Pasa del 51% de verdaderos positivos a más del 80% combinando análisis de alcanzabilidad, <em>baselines</em> de deuda heredada y reglas de supresión versionadas en Git.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PESTAÑA 4: CONVERGENCIA QUALITYOPS
+         ========================================================= -->
+    <section id="tab-convergencia" class="tab-panel space-y-6">
+      <div class="qops-audio-slot" data-audio-tab="convergencia"></div>
+      <!-- Brecha Intención vs Ejecución -->
+      <div class="card p-5 sm:p-6">
+        <h2 class="text-lg sm:text-xl font-bold text-slate-900 mb-1">La brecha Intención vs. Ejecución</h2>
+        <p class="text-xs text-slate-500 mb-5">El 68% ve valioso alinear QA y seguridad, pero solo el 33% confía en poder escalarlos juntos.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div><div class="text-xs font-bold text-slate-600 mb-2">Valor percibido de alinear QA + Sec</div><div id="svg-conv-val"></div></div>
+          <div><div class="text-xs font-bold text-slate-600 mb-2">Alineación actual real</div><div id="svg-conv-align"></div></div>
+          <div><div class="text-xs font-bold text-slate-600 mb-2">Confianza en escalar juntos</div><div id="svg-conv-conf"></div></div>
+        </div>
+      </div>
+
+      <!-- Prioridades inversión 12m -->
+      <div class="card p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-7">
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-1">Prioridades de inversión (12 meses)</h3>
+          <p class="text-xs text-slate-500 mb-4">Las capacidades de IA lideran con el 35,7%, casi duplicando a la automatización QA.</p>
+          <div id="svg-conv-inv"></div>
+        </div>
+        <div class="lg:col-span-5 p-4 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-950 leading-relaxed">
+          <strong>Riesgo de «silos inteligentes paralelos»:</strong> si QA compra IA para generar tests y AppSec compra otra IA para alertar vulnerabilidades sin compartir contexto, se acelera la fragmentación en vez de resolverla.
+        </div>
+      </div>
+
+      <!-- 13 Obstáculos estructurales interactivos -->
+      <div class="card p-5 sm:p-6">
+        <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-1">Los 13 obstáculos estructurales (haz clic para ver el plan)</h3>
+        <p class="text-xs text-slate-500 mb-4">El cuello de botella no es la falta de herramientas, sino la orquestación y los incentivos.</p>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div id="obstacles-list" class="lg:col-span-7 space-y-2"></div>
+          <div id="obstacle-detail" class="lg:col-span-5 p-5 rounded-xl bg-[#F5F7FB] border border-slate-200 self-start lg:sticky lg:top-32"></div>
+        </div>
+      </div>
+
+      <!-- Matriz RACI editable -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+          <div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">Matriz RACI de Riesgo de Release (editable)</h3>
+            <p class="text-xs text-slate-500">Haz clic en cualquier celda para rotar entre <strong>A / R / C / I / —</strong>. Cada fila debe tener exactamente un <strong>A</strong> (Accountable).</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <button data-raci="startup" class="raci-pre px-2.5 py-1 text-xs font-semibold rounded-lg border border-slate-300 bg-white hover:border-[#2563EB]">Startup Ágil</button>
+            <button data-raci="saas" class="raci-pre px-2.5 py-1 text-xs font-semibold rounded-lg border border-[#2563EB] bg-blue-50 text-[#2563EB]">Scale-up SaaS</button>
+            <button data-raci="reg" class="raci-pre px-2.5 py-1 text-xs font-semibold rounded-lg border border-slate-300 bg-white hover:border-[#4F46E5]">Banca / Salud</button>
+          </div>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse min-w-[680px] text-xs">
+            <thead>
+              <tr class="border-b border-slate-200 bg-slate-50 text-[11px] uppercase text-slate-500">
+                <th class="py-2.5 px-3">Decisión</th>
+                <th class="py-2.5 px-2 text-center">Producto</th>
+                <th class="py-2.5 px-2 text-center">Ingeniería</th>
+                <th class="py-2.5 px-2 text-center">QA</th>
+                <th class="py-2.5 px-2 text-center">Seguridad</th>
+                <th class="py-2.5 px-2 text-center">Dir./Compliance</th>
+                <th class="py-2.5 px-2 text-center">Validación</th>
+              </tr>
+            </thead>
+            <tbody id="raci-tbody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Mapeo Regulatorio 2026 -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+          <div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">Mapeo Regulatorio y Estándares 2026</h3>
+            <p class="text-xs text-slate-500">El alcance exacto varía según jurisdicción, sector y clasificación de riesgo del sistema.</p>
+          </div>
+          <div id="reg-filters" class="flex flex-wrap gap-1.5"></div>
+        </div>
+        <div id="reg-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+
+      <!-- Hoja de ruta 90 días -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <h3 class="text-base sm:text-lg font-bold text-slate-900">Hoja de ruta de convergencia (90 días)</h3>
+          <span id="rm90-pct" class="px-2.5 py-1 rounded-full bg-emerald-50 text-[#059669] text-xs font-mono-num font-bold">0/9</span>
+        </div>
+        <div id="rm90-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+      </div>
+
+      <!-- Mapa equilibrado de herramientas -->
+      <div class="card p-5 sm:p-6 overflow-x-auto">
+        <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-3">Ecosistema equilibrado de herramientas</h3>
+        <table class="w-full text-left border-collapse min-w-[660px] text-xs">
+          <thead>
+            <tr class="border-b border-slate-200 bg-slate-50 text-[11px] uppercase text-slate-500">
+              <th class="py-2.5 px-3">Categoría</th>
+              <th class="py-2.5 px-3">Suite unificada QualityOps</th>
+              <th class="py-2.5 px-3">Alternativas complementarias de la industria</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr><td class="py-2.5 px-3 font-bold">Gestión de tests</td><td class="py-2.5 px-3">TestRail, Xray, Testmo, DesignWise, Xporter</td><td class="py-2.5 px-3">Zephyr, Allure TestOps, Qase</td></tr>
+            <tr><td class="py-2.5 px-3 font-bold">Automatización UI / API</td><td class="py-2.5 px-3">Ranorex</td><td class="py-2.5 px-3">Playwright, Cypress, Postman, k6</td></tr>
+            <tr><td class="py-2.5 px-3 font-bold">SAST / SCA / DAST / Protección</td><td class="py-2.5 px-3">Kiuwan, PreEmptive</td><td class="py-2.5 px-3">Semgrep, Snyk, Trivy, SonarQube, OWASP ZAP</td></tr>
+            <tr><td class="py-2.5 px-3 font-bold">Orquestación y Observabilidad</td><td class="py-2.5 px-3">Sembi IQ</td><td class="py-2.5 px-3">DefectDojo, OpenTelemetry, Backstage, Langfuse</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PESTAÑA 5: LABORATORIOS Y CALCULADORAS
+         ========================================================= -->
+    <section id="tab-labs" class="tab-panel space-y-6">
+      <div class="qops-audio-slot" data-audio-tab="labs"></div>
+      <!-- Lab 1: Calculadora de Coste del Ruido y Fuga de Defectos -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+          <div>
+            <h2 class="text-lg sm:text-xl font-bold text-slate-900">1. Calculadora de Coste del Ruido de Alertas y Fuga de Defectos</h2>
+        <div class="qops-lab-audio mt-3" data-audio-lab="noise"></div>
+            <p class="text-xs text-slate-500">Estimación orientativa del impacto financiero de los falsos positivos y defectos en producción.</p>
+          </div>
+          <select id="calc-cur" class="px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold bg-white">
+            <option value="€">EUR (€)</option>
+            <option value="$">USD ($)</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-5 space-y-3 bg-[#F5F7FB] border border-slate-200 rounded-xl p-4 text-xs">
+            <div><div class="flex justify-between font-semibold mb-1"><span>Alertas seguridad/mes</span><span id="c-alerts-v" class="font-mono-num">800</span></div><input id="c-alerts" type="range" class="q-slider" min="100" max="5000" step="50" value="800" /></div>
+            <div><div class="flex justify-between font-semibold mb-1"><span>% Verdaderos positivos actual</span><span id="c-tp-v" class="font-mono-num text-[#DC2626]">51%</span></div><input id="c-tp" type="range" class="q-slider coral" min="20" max="95" step="1" value="51" /></div>
+            <div><div class="flex justify-between font-semibold mb-1"><span>Minutos triaje por alerta</span><span id="c-min-v" class="font-mono-num">18 min</span></div><input id="c-min" type="range" class="q-slider amber" min="5" max="45" step="1" value="18" /></div>
+            <div><div class="flex justify-between font-semibold mb-1"><span>Coste medio hora ingeniería</span><span id="c-rate-v" class="font-mono-num">65 €/h</span></div><input id="c-rate" type="range" class="q-slider" min="25" max="150" step="5" value="65" /></div>
+            <div><div class="flex justify-between font-semibold mb-1"><span>% Verdaderos positivos objetivo</span><span id="c-tpo-v" class="font-mono-num text-[#059669]">85%</span></div><input id="c-tpo" type="range" class="q-slider teal" min="60" max="95" step="1" value="85" /></div>
+            <div><div class="flex justify-between font-semibold mb-1"><span>Defectos escapados a prod/mes</span><span id="c-bugs-v" class="font-mono-num">8</span></div><input id="c-bugs" type="range" class="q-slider coral" min="1" max="60" step="1" value="8" /></div>
+            <div><div class="flex justify-between font-semibold mb-1"><span>Coste medio por incidente prod</span><span id="c-bcost-v" class="font-mono-num">4.500 €</span></div><input id="c-bcost" type="range" class="q-slider amber" min="500" max="25000" step="250" value="4500" /></div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col justify-between space-y-4">
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div class="p-3.5 rounded-xl border border-slate-200 bg-white"><div class="text-[10px] font-semibold uppercase text-slate-500">Horas/año en ruido</div><div id="c-out-h" class="text-xl font-extrabold font-mono-num text-[#D97706] mt-1">0 h</div></div>
+              <div class="p-3.5 rounded-xl border border-slate-200 bg-white"><div class="text-[10px] font-semibold uppercase text-slate-500">Coste anual ruido</div><div id="c-out-nc" class="text-xl font-extrabold font-mono-num text-[#DC2626] mt-1">0 €</div></div>
+              <div class="p-3.5 rounded-xl border border-slate-200 bg-white"><div class="text-[10px] font-semibold uppercase text-slate-500">Ahorro potencial*</div><div id="c-out-sav" class="text-xl font-extrabold font-mono-num text-[#059669] mt-1">0 €</div></div>
+              <div class="p-3.5 rounded-xl border border-slate-200 bg-white"><div class="text-[10px] font-semibold uppercase text-slate-500">Fuga defectos/año</div><div id="c-out-bug" class="text-xl font-extrabold font-mono-num text-slate-900 mt-1">0 €</div></div>
+            </div>
+            <div class="p-4 rounded-xl bg-[#F5F7FB] border border-slate-200">
+              <div class="text-xs font-bold text-slate-900 mb-2">Comparativa anual de coste del ruido (Actual vs. Optimizado)</div>
+              <div id="svg-noise-compare"></div>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200">
+              <div class="text-xs font-bold text-slate-900 mb-2">Multiplicador relativo orientativo de corregir un defecto</div>
+              <div class="grid grid-cols-4 gap-2 text-center text-[11px] font-mono-num">
+                <div class="p-2 rounded-lg bg-emerald-50 text-[#059669]"><strong>~1x</strong><br>Requisitos</div>
+                <div class="p-2 rounded-lg bg-blue-50 text-[#2563EB]"><strong>~5x</strong><br>Dev / PR</div>
+                <div class="p-2 rounded-lg bg-amber-50 text-[#D97706]"><strong>~15x</strong><br>QA / Staging</div>
+                <div class="p-2 rounded-lg bg-rose-50 text-[#DC2626]"><strong>~30–60x</strong><br>Producción</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lab 2: Radar de Madurez QualityOps -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-lg sm:text-xl font-bold text-slate-900">2. Radar de Madurez QualityOps (6 ejes)</h2>
+        <div class="qops-lab-audio mt-3" data-audio-lab="radar"></div>
+            <p class="text-xs text-slate-500">Compara tu equipo frente a la media estimada del mercado y el top decil QualityOps.</p>
+          </div>
+          <div class="flex flex-wrap gap-3 text-[11px]">
+            <label class="inline-flex items-center gap-1 cursor-pointer"><input type="checkbox" id="rad-show-mkt" checked class="accent-[#D97706]" /> Media mercado</label>
+            <label class="inline-flex items-center gap-1 cursor-pointer"><input type="checkbox" id="rad-show-top" checked class="accent-[#059669]" /> Top decil</label>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div id="rad-sliders" class="lg:col-span-5 space-y-3 text-xs"></div>
+          <div class="lg:col-span-4 flex justify-center"><div id="svg-radar" class="w-full max-w-[330px]"></div></div>
+          <div id="rad-diag" class="lg:col-span-3 p-4 rounded-xl bg-[#F5F7FB] border border-slate-200 text-xs space-y-2"></div>
+        </div>
+      </div>
+
+      <!-- Lab 3: Evaluador Rápido DORA -->
+      <div class="card p-5 sm:p-6">
+        <h2 class="text-lg sm:text-xl font-bold text-slate-900 mb-4">3. Evaluador Rápido de Métricas DORA</h2>
+        <div class="qops-lab-audio mt-3" data-audio-lab="dora"></div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs mb-4">
+          <div><label class="block font-semibold mb-1">Frecuencia despliegue</label><select id="dora-freq" class="w-full px-2.5 py-2 rounded-lg border border-slate-300 bg-white"><option value="1">Trimestral / menor</option><option value="2">Mensual / quincenal</option><option value="3" selected>Semanal / diaria</option><option value="4">Múltiples veces al día</option></select></div>
+          <div><label class="block font-semibold mb-1">Lead Time for Changes</label><select id="dora-lt" class="w-full px-2.5 py-2 rounded-lg border border-slate-300 bg-white"><option value="1">&gt; 1 mes</option><option value="2">1 semana – 1 mes</option><option value="3" selected>1 día – 1 semana</option><option value="4">&lt; 1 día</option></select></div>
+          <div><label class="block font-semibold mb-1">Change Failure Rate (CFR)</label><select id="dora-cfr" class="w-full px-2.5 py-2 rounded-lg border border-slate-300 bg-white"><option value="1">&gt; 30%</option><option value="2" selected>15% – 30%</option><option value="3">5% – 15%</option><option value="4">&lt; 5%</option></select></div>
+          <div><label class="block font-semibold mb-1">MTTR (recuperación)</label><select id="dora-mttr" class="w-full px-2.5 py-2 rounded-lg border border-slate-300 bg-white"><option value="1">&gt; 1 semana</option><option value="2">1 día – 1 semana</option><option value="3" selected>&lt; 1 día</option><option value="4">&lt; 1 hora</option></select></div>
+        </div>
+        <div id="dora-result" class="p-4 rounded-xl bg-blue-50/70 border border-blue-200 text-xs sm:text-sm text-slate-800"></div>
+      </div>
+
+      <!-- Lab 4: Cartera Editable de Quality Gates -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+          <div>
+            <h2 class="text-lg sm:text-xl font-bold text-slate-900">4. Cartera Editable de Quality Gates e Iniciativas</h2>
+        <div class="qops-lab-audio mt-3" data-audio-lab="gates"></div>
+            <p class="text-xs text-slate-500">Persistente en <code>localStorage</code> con exportación CSV compatible con Excel (UTF-8 con BOM).</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <select id="gate-filter" class="px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs bg-white">
+              <option value="Todos">Todos los estados</option><option>Pendiente</option><option>En curso</option><option>Completado</option>
+            </select>
+            <button id="gate-add-btn" class="px-3 py-1.5 rounded-lg bg-[#2563EB] text-white text-xs font-semibold hover:bg-blue-700">+ Añadir</button>
+            <button id="gate-csv-btn" class="px-3 py-1.5 rounded-lg border border-slate-300 bg-white text-xs font-semibold hover:bg-slate-50">Exportar CSV</button>
+          </div>
+        </div>
+        <form id="gate-form" class="hidden mb-4 p-4 rounded-xl bg-[#F5F7FB] border border-slate-200 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 text-xs">
+          <input id="gf-name" required placeholder="Iniciativa *" class="px-2.5 py-1.5 rounded-md border border-slate-300 bg-white" />
+          <input id="gf-area" required placeholder="Área (QA/AppSec/CI) *" class="px-2.5 py-1.5 rounded-md border border-slate-300 bg-white" />
+          <select id="gf-imp" class="px-2.5 py-1.5 rounded-md border border-slate-300 bg-white"><option>Alto</option><option>Medio</option><option>Bajo</option></select>
+          <select id="gf-eff" class="px-2.5 py-1.5 rounded-md border border-slate-300 bg-white"><option>Bajo</option><option>Medio</option><option>Alto</option></select>
+          <input id="gf-own" required placeholder="Responsable *" class="px-2.5 py-1.5 rounded-md border border-slate-300 bg-white" />
+          <div class="sm:col-span-2 lg:col-span-5 flex justify-end gap-2">
+            <button type="button" id="gf-cancel" class="px-3 py-1.5 rounded-md border border-slate-300 bg-white">Cancelar</button>
+            <button type="submit" class="px-4 py-1.5 rounded-md bg-[#059669] text-white font-semibold">Guardar</button>
+          </div>
+        </form>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse min-w-[740px] text-xs">
+            <thead>
+              <tr class="border-b border-slate-200 bg-slate-50 text-[11px] uppercase text-slate-500">
+                <th class="py-2.5 px-3">Iniciativa</th><th class="py-2.5 px-2">Área</th><th class="py-2.5 px-2">Impacto</th><th class="py-2.5 px-2">Esfuerzo</th><th class="py-2.5 px-2">Responsable</th><th class="py-2.5 px-2">Estado</th><th class="py-2.5 px-2"></th>
+              </tr>
+            </thead>
+            <tbody id="gate-tbody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PESTAÑA 6: GOBERNANZA Y AUDITORÍA IA
+         ========================================================= -->
+    <section id="tab-gobernanza" class="tab-panel space-y-6">
+      <div class="qops-audio-slot" data-audio-tab="gobernanza"></div>
+      <!-- Visor Traza JSON append-only -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 mb-4">
+          <div>
+            <h2 class="text-lg sm:text-xl font-bold text-slate-900">Visor de Traza de Auditoría Inmutable (JSON <em>append-only</em>)</h2>
+            <p class="text-xs text-slate-500">Trazabilidad firmada fuera del LLM para agentes de código, QA y remediación AppSec.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <label class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs font-semibold cursor-pointer">
+              <input id="pii-mask" type="checkbox" checked class="accent-[#059669]" /> Enmascarar PII / Secretos
+            </label>
+            <button id="btn-verify-hash" class="px-3 py-1.5 rounded-lg bg-[#4F46E5] text-white text-xs font-semibold hover:bg-indigo-700">Verificar cadena de hashes</button>
+            <button id="btn-copy-json" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-semibold hover:bg-[#2563EB]">Copiar JSON</button>
+          </div>
+        </div>
+        <div id="trace-tabs" class="flex flex-wrap gap-1.5 mb-3"></div>
+        <div id="hash-verify-msg" class="hidden mb-3 p-3 rounded-lg bg-emerald-50 border border-emerald-200 text-xs text-[#059669] font-semibold"></div>
+        <pre id="trace-output" class="p-4 rounded-xl bg-slate-900 text-slate-100 font-mono text-[11px] sm:text-xs overflow-x-auto leading-relaxed"></pre>
+      </div>
+
+      <!-- Simulador HITL -->
+      <div class="card p-5 sm:p-6">
+        <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-1">Simulador de Supervisión Humana (HITL)</h3>
+        <p class="text-xs text-slate-500 mb-4">Elige la política de control adecuada para cada escenario crítico y recibe feedback inmediato.</p>
+        <div id="hitl-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+
+      <!-- Checklist Observabilidad independiente -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">Checklist: Observabilidad independiente y menor privilegio</h3>
+            <p class="text-xs text-slate-500">8 controles esenciales fuera del propio LLM.</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="w-28 h-2.5 bg-slate-200 rounded-full overflow-hidden"><div id="obs-bar" class="h-full bg-[#059669] transition-all" style="width:0%"></div></div>
+            <span id="obs-pct" class="text-xs font-mono-num font-bold">0%</span>
+          </div>
+        </div>
+        <div id="obs-list" class="grid grid-cols-1 md:grid-cols-2 gap-2.5"></div>
+      </div>
+
+      <!-- Matriz OWASP IA -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+          <h3 class="text-base sm:text-lg font-bold text-slate-900">Matriz de Riesgos OWASP para Código y Agentes IA</h3>
+          <div id="owasp-filters" class="flex flex-wrap gap-1.5"></div>
+        </div>
+        <div id="owasp-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+    
+      <!-- Puente al ecosistema corporate.fenix.ninja -->
+      <div class="card p-5 sm:p-6" style="border-color: rgba(242,92,31,0.45) !important;">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+          <div>
+            <span class="badge mb-2">Ecosistema corporate.fenix.ninja</span>
+            <h3 class="text-base sm:text-lg font-bold">Conecta QualityOps con ROI financiero y cumplimiento europeo</h3>
+            <p class="text-xs text-slate-500 mt-1">Continúa en ventana nueva con las otras dos suites corporativas.</p>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <a href="https://roi-ai.corporate.fenix.ninja/" target="_blank" rel="noopener noreferrer" class="bridge-card">
+            <div>
+              <span class="badge mb-2">FinOps &amp; ROI</span>
+              <h4 class="text-sm font-bold">ROI-AI · Retorno de IA en Equipos</h4>
+              <p class="text-xs text-slate-500 mt-1">Traduce el ahorro en ruido de alertas y defectos a payback y ROI a 36 meses con Sprint IA de 5 días.</p>
+            </div>
+            <span class="bridge-cta">Abrir ROI-AI en nueva ventana ↗</span>
+          </a>
+          <a href="https://europa.fenix.ninja/herramientas" target="_blank" rel="noopener noreferrer" class="bridge-card">
+            <div>
+              <span class="badge mb-2">EU AI Act</span>
+              <h4 class="text-sm font-bold">Europa · Suite del Reglamento de IA UE</h4>
+              <p class="text-xs text-slate-500 mt-1">Clasificador de Riesgo RIA, 12 checklists oficiales de AESIA, notificación y servidor eu-ai-act-mcp.</p>
+            </div>
+            <span class="bridge-cta">Abrir Europa en nueva ventana ↗</span>
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- =========================================================
+         PESTAÑA 7: PROMPTS, CONCEPTOS Y QUIZ
+         ========================================================= -->
+    <section id="tab-prompts" class="tab-panel space-y-6">
+      <div class="qops-audio-slot" data-audio-tab="prompts"></div>
+      <!-- 14 Prompts -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 mb-4">
+          <div>
+            <h2 class="text-lg sm:text-xl font-bold text-slate-900">Biblioteca de 14 Prompts Profesionales</h2>
+            <p class="text-xs text-slate-500">Sustituye las variables <span class="prompt-var">[ENTRE CORCHETES]</span> antes de ejecutarlos.</p>
+          </div>
+          <input id="pr-search" type="text" placeholder="Buscar prompt..." class="px-3 py-1.5 text-xs rounded-lg border border-slate-300 bg-white lg:w-64" />
+        </div>
+        <div id="pr-filters" class="flex flex-wrap gap-1.5 mb-4"></div>
+        <div id="pr-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+
+      <!-- Glosario 28 conceptos -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slate-900">Glosario interactivo (28 conceptos clave)</h3>
+            <p class="text-xs text-slate-500">Búsqueda instantánea por término o categoría.</p>
+          </div>
+          <input id="gl-search" type="text" placeholder="Buscar concepto..." class="px-3 py-1.5 text-xs rounded-lg border border-slate-300 bg-white sm:w-56" />
+        </div>
+        <div id="gl-filters" class="flex flex-wrap gap-1.5 mb-4"></div>
+        <div id="gl-list" class="space-y-2"></div>
+      </div>
+
+      <!-- Mini-Quiz 8 preguntas -->
+      <div class="card p-5 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slate-900">Mini-Quiz de Dominio QualityOps (8 preguntas)</h3>
+            <p class="text-xs text-slate-500">Puntuación guardada automáticamente en tu navegador.</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="w-24 h-2 bg-slate-200 rounded-full overflow-hidden"><div id="qz-bar" class="h-full bg-[#2563EB] transition-all" style="width:0%"></div></div>
+            <span id="qz-score" class="px-2.5 py-1 rounded-full bg-blue-50 text-[#2563EB] text-xs font-mono-num font-bold">0 / 8</span>
+            <button id="qz-reset" class="px-2.5 py-1 rounded-lg border border-slate-300 text-xs font-semibold hover:bg-slate-50">Reiniciar</button>
+          </div>
+        </div>
+        <div id="qz-list" class="space-y-4"></div>
+        <div id="qz-summary" class="hidden mt-5 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-sm text-emerald-950"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="mt-10 border-t">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 text-xs flex flex-col sm:flex-row justify-between gap-3">
+      <div><strong style="color:#F2F2F0;">QualityOps 2026</strong> · <a href="https://corporate.fenix.ninja/" target="_blank" rel="noopener noreferrer" style="color:#F25C1F;text-decoration:none;">corporate.fenix.ninja</a></div>
+      <div>Simuladores y benchmarks orientativos para ingeniería, QA, AppSec y gobierno de IA.</div>
+    </div>
+  </footer>
+
+  
+  <script src="js/audio-data.js?v=20261217a"></script>
+  <script src="js/audio-player.js?v=20261217a"></script>
+  <script src="js/app.js?v=20261217a"></script>
+</body>
+</html>
