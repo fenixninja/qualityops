@@ -511,6 +511,30 @@ document.addEventListener('DOMContentLoaded', () => {
       cIds.forEach((id) => document.getElementById(id).addEventListener('input', updateCalc));
       updateCalc();
 
+      document.getElementById('qops-export-md')?.addEventListener('click', () => {
+        const md = [
+          '# Resumen Ejecutivo · Coste del Ruido de Alertas y Calidad (QualityOps 2026)',
+          '',
+          `- **Horas/año en falsos positivos:** ${document.getElementById('c-out-h').textContent}`,
+          `- **Coste anual del ruido:** ${document.getElementById('c-out-nc').textContent}`,
+          `- **Ahorro anual proyectado:** ${document.getElementById('c-out-sav').textContent}`,
+          `- **Coste anual por fuga de defectos:** ${document.getElementById('c-out-bug').textContent}`,
+          `- **Evaluación DORA:** ${document.getElementById('dora-result').innerText}`,
+          '',
+          '---',
+          '*Diagnóstico generado en [corporate.fenix.ninja](https://corporate.fenix.ninja/) · ¿Validamos este plan en 30 min? → https://fenix.ninja/#contact*'
+        ].join('\n');
+        const blob = new Blob([md], { type: 'text/markdown;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'resumen_ejecutivo_qualityops.md';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      });
+
       // Radar Madurez QualityOps
       const radAxes = ['CI/CD QA', 'DevSecOps', 'Auto. riesgo', 'Calidad señal', 'Gobernanza IA', 'Cultura KPIs'];
       const radMkt = [3.5, 3.8, 5.2, 5.1, 4.0, 4.5];
