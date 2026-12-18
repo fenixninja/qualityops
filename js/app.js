@@ -835,4 +835,58 @@ document.addEventListener('DOMContentLoaded', () => {
           if (item) window.CORP_AUDIO.mount(slot, item, { compact: true, hoverZoneEl: card || slot });
         });
       }
+
+      // Evaluador CISO: 4 preguntas obligatorias a proveedores de Pentesting Agéntico (2026)
+      const pvChecks = Array.from(document.querySelectorAll('.pv-check'));
+      const pvVerdict = document.getElementById('pentest-vendor-verdict');
+      const pvCopyBtn = document.getElementById('btn-copy-pentest-eval');
+      if (pvChecks.length && pvVerdict) {
+        let pvState = lsGet('pentest_vendor_4q', { residency: true, scope: true, hitl: true, depth: false });
+        pvChecks.forEach((cb) => { cb.checked = Boolean(pvState[cb.dataset.pv]); });
+        const renderPv = () => {
+          const ok = pvChecks.filter((c) => c.checked).length;
+          const missing = pvChecks.filter((c) => !c.checked).map((c) => c.dataset.pv);
+          let badge = 'BLOQUEAR COMPRA';
+          let msg = 'Faltan controles críticos de privacidad, scope o trazabilidad. Mantener en evaluación offline hasta aportar evidencia contractual y técnica.';
+          if (ok === 4) {
+            badge = 'APROBABLE CON HITL';
+            msg = 'Cumple las 4 condiciones de confianza (residencia, scope/log append-only, firma humana HITL y profundidad reproducible). Listo para pasar del 55 % Shadow AI a uso corporativo aprobado.';
+          } else if (ok >= 2 && pvState.residency && pvState.scope) {
+            badge = 'PILOTO CONDICIONADO';
+            msg = 'Base de privacidad y alcance cubierta, pero exige cerrar los controles pendientes antes de ampliar a producción.';
+          }
+          pvVerdict.innerHTML = `<div class="flex flex-wrap items-center justify-between gap-2 mb-1"><span class="badge">${badge}</span><span class="font-mono text-[11px] text-slate-500">Cobertura: ${ok} / 4 criterios CISO</span></div><p class="text-slate-700">${msg}</p>`;
+          return { ok, badge, msg, missing };
+        };
+        pvChecks.forEach((cb) => cb.addEventListener('change', () => {
+          pvState[cb.dataset.pv] = cb.checked;
+          lsSet('pentest_vendor_4q', pvState);
+          renderPv();
+        }));
+        const getMd = () => {
+          const r = renderPv();
+          const labels = {
+            residency: '1. Residencia de datos y modelos (local/UE, sin reentrenamiento)',
+            scope: '2. Límites duros de scope/permisos + log append-only',
+            hitl: '3. Punto explícito de firma humana (HITL)',
+            depth: '4. Evidencia reproducible de profundidad en lógica de negocio'
+          };
+          return [
+            '# Acta de Evaluación CISO — Agentes de Pentesting IA (2026)',
+            `- **Veredicto:** ${r.badge} (${r.ok}/4)`,
+            `- **Diagnóstico:** ${r.msg}`,
+            '',
+            '## Checklist de los 4 criterios obligatorios',
+            ...Object.entries(labels).map(([k, txt]) => `- [${pvState[k] ? 'x' : ' '}] ${txt}`),
+            '',
+            '> Referencia: PortSwigger *Going Deeper: AI Agents and Pentesting 2026* (N=918) · Matriz fenix.ninja (QualityOps + corporate-ai-mcp).'
+          ].join('\n');
+        };
+        renderPv();
+        if (pvCopyBtn) pvCopyBtn.addEventListener('click', () => copyText(getMd(), () => {
+          const prev = pvCopyBtn.textContent;
+          pvCopyBtn.textContent = '✓ Acta copiada';
+          setTimeout(() => { pvCopyBtn.textContent = prev; }, 1600);
+        }));
+      }
     });

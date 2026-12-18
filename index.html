@@ -407,6 +407,108 @@
           <p class="text-xs text-slate-600 leading-relaxed">Pasa del 51% de verdaderos positivos a más del 80% combinando análisis de alcanzabilidad, <em>baselines</em> de deuda heredada y reglas de supresión versionadas en Git.</p>
         </div>
       </div>
+
+      <!-- Módulo Pentesting Agéntico 2026: 4 Miedos del Mercado vs Ingeniería Real + Evaluador Proveedores -->
+      <div class="card p-5 sm:p-6 space-y-5" style="border-color: rgba(242,92,31,0.45) !important;">
+        <div class="flex flex-wrap items-start justify-between gap-3">
+          <div>
+            <span class="badge mb-2">Investigación AppSec 2026 · N = 918 (95 países · PortSwigger)</span>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">Pentesting Agéntico 2026: Profundidad, Shadow AI e Ingeniería sin Humo</h3>
+            <p class="text-xs text-slate-500 mt-1 max-w-3xl leading-relaxed">
+              El 64 % de los equipos tiene más carga de seguridad que hace un año, pero el verdadero cuello de botella no es cobertura superficial sino <strong>profundidad investigativa (41 %)</strong>. Frente a consultoras de PowerPoint, la ingeniería real responde 1 a 1 a los 4 miedos que frenan a CISOs, AppSec Leads y CTOs.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4 KPIs de mercado -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="font-mono-num text-xl sm:text-2xl font-extrabold text-[#F25C1F]">64 %</div>
+            <div class="text-[11px] text-slate-500 mt-1">Más carga de testing AppSec que hace un año (solo 7 % menos).</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="font-mono-num text-xl sm:text-2xl font-extrabold text-[#F25C1F]">41 %</div>
+            <div class="text-[11px] text-slate-500 mt-1">Señala la falta de profundidad investigativa como brecha nº 1.</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200">
+            <div class="font-mono-num text-xl sm:text-2xl font-extrabold text-[#F25C1F]">55 %</div>
+            <div class="text-[11px] text-slate-500 mt-1">Usa agentes IA semanalmente <strong>sin aprobación</strong> (Shadow AI ofensivo).</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="font-mono-num text-xl sm:text-2xl font-extrabold text-[#F25C1F]">81 %</div>
+            <div class="text-[11px] text-slate-500 mt-1">De usuarios activos exige humano al mando (HITL); solo 10 % sin supervisión.</div>
+          </div>
+        </div>
+
+        <!-- Matriz 1 a 1: 4 miedos del mercado vs Ingeniería real fenix.ninja -->
+        <div>
+          <h4 class="font-bold text-xs sm:text-sm uppercase tracking-wider text-slate-900 mb-3">Matriz 1 a 1: Los 4 miedos del mercado vs. Ingeniería real (fenix.ninja)</h4>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="badge">Miedo #1 · 41 %</span>
+                <span class="font-mono text-[11px] text-slate-500">Barrera nº 1</span>
+              </div>
+              <h5 class="font-bold text-sm text-slate-900">Fuga o residencia de datos sensibles</h5>
+              <p class="text-xs text-slate-500 leading-relaxed"><strong style="color:#F25C1F;">Respuesta de ingeniería:</strong> arquitectura local / privada (<code>0 bytes</code> fuera en auditorías), minimización PII en vuelo y gobierno verificable bajo <strong>EU AI Act / RGPD</strong> (<a href="https://europa.fenix.ninja/" target="_blank" rel="noopener noreferrer" style="color:#F25C1F;text-decoration:underline;">europa.fenix.ninja</a>).</p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="badge">Miedo #2 · 30 %</span>
+                <span class="font-mono text-[11px] text-slate-500">Condición confianza #1</span>
+              </div>
+              <h5 class="font-bold text-sm text-slate-900">Falta de límites de scope y permisos</h5>
+              <p class="text-xs text-slate-500 leading-relaxed"><strong style="color:#F25C1F;">Respuesta de ingeniería:</strong> agentes con <strong>guardrails estrictos de alcance</strong>, tokens efímeros NHI (menor privilegio) y <strong>ACL pre-filtering</strong> antes de tocar índices o APIs (<a href="https://rag.corporate.fenix.ninja/" target="_blank" rel="noopener noreferrer" style="color:#F25C1F;text-decoration:underline;">rag.corporate.fenix.ninja</a>).</p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="badge">Miedo #3 · 23 %</span>
+                <span class="font-mono text-[11px] text-slate-500">Condición confianza #2</span>
+              </div>
+              <h5 class="font-bold text-sm text-slate-900">Falta de registro de acciones y evidencias</h5>
+              <p class="text-xs text-slate-500 leading-relaxed"><strong style="color:#F25C1F;">Respuesta de ingeniería:</strong> <strong>trazas inalterables <code>append-only</code></strong> con cadena hash (<code>prev_hash</code> + firma), OpenTelemetry externo al LLM y evidencias reproducibles por cada hallazgo (automatizable vía <code>corporate-ai-mcp</code>).</p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="badge">Miedo #4 · 81 %</span>
+                <span class="font-mono text-[11px] text-slate-500">Supervisión activa</span>
+              </div>
+              <h5 class="font-bold text-sm text-slate-900">Perder el control humano sobre qué cuenta</h5>
+              <p class="text-xs text-slate-500 leading-relaxed"><strong style="color:#F25C1F;">Respuesta de ingeniería:</strong> <strong>Human-in-the-Loop (HITL) determinista</strong>: el agente investiga en profundidad las zonas que antes quedaban sin explorar (50 %), pero el humano valida severidad, impacto de negocio y firma antes de actuar.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Evaluador interactivo de las 4 preguntas a proveedores -->
+        <div class="p-4 sm:p-5 rounded-xl bg-slate-50 border border-slate-200 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h4 class="font-bold text-sm text-slate-900">Evaluador CISO: las 4 preguntas obligatorias a cualquier proveedor de agentes AppSec</h4>
+              <p class="text-xs text-slate-500 mt-0.5">Marca lo que el proveedor demuestra con evidencia contractual y técnica (no con slides).</p>
+            </div>
+            <button id="btn-copy-pentest-eval" type="button" class="px-3 py-1.5 rounded-lg border border-amber-200 bg-amber-50 text-xs font-mono font-semibold" style="color:#F25C1F;">Copiar acta CISO (.md)</button>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3" id="pentest-vendor-checks">
+            <label class="flex items-start gap-2.5 p-3 rounded-lg bg-white border border-slate-200 cursor-pointer text-xs">
+              <input type="checkbox" class="pv-check mt-0.5" data-pv="residency" />
+              <span><strong>1. Residencia y modelos:</strong> sabemos exactamente adónde van los datos de test, qué modelos los ven y dónde se almacenan (opción local/UE sin reentrenamiento).</span>
+            </label>
+            <label class="flex items-start gap-2.5 p-3 rounded-lg bg-white border border-slate-200 cursor-pointer text-xs">
+              <input type="checkbox" class="pv-check mt-0.5" data-pv="scope" />
+              <span><strong>2. Scope y registro completo:</strong> límites duros de alcance/permisos y log inalterable <code>append-only</code> de cada petición, acción y hallazgo.</span>
+            </label>
+            <label class="flex items-start gap-2.5 p-3 rounded-lg bg-white border border-slate-200 cursor-pointer text-xs">
+              <input type="checkbox" class="pv-check mt-0.5" data-pv="hitl" />
+              <span><strong>3. Aprobación humana (HITL):</strong> existe un punto explícito de firma humana que confirma cada hallazgo antes de abrir remediación o explotar.</span>
+            </label>
+            <label class="flex items-start gap-2.5 p-3 rounded-lg bg-white border border-slate-200 cursor-pointer text-xs">
+              <input type="checkbox" class="pv-check mt-0.5" data-pv="depth" />
+              <span><strong>4. Evidencia de profundidad:</strong> demuestra profundidad real en lógica de negocio (no solo cobertura superficial) con evidencia reproducible por hallazgo.</span>
+            </label>
+          </div>
+          <div id="pentest-vendor-verdict" class="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-xs leading-relaxed"></div>
+        </div>
+      </div>
     </section>
 
     <!-- =========================================================
@@ -796,7 +898,7 @@
   
   <script src="js/audio-data.js?v=20261217a"></script>
   <script src="js/audio-player.js?v=20261217a"></script>
-  <script src="js/app.js?v=20261218b"></script>
+  <script src="js/app.js?v=20261218d"></script>
   <script>
     (() => {
       const btn = document.getElementById('mobile-menu-btn');
