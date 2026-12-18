@@ -16,45 +16,41 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/styles.css?v=20261217a" />
+  <link rel="stylesheet" href="css/styles.css?v=20261218b" />
 </head>
 
 <body>
   <!-- Tooltip flotante global para gráficos SVG -->
   <div id="tooltip" role="tooltip" aria-hidden="true"></div>
 
-  <!-- CABECERA FIJA -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-3">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2.5 border-b border-slate-100">
-        <div class="flex items-center gap-3">
-          <div class="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center font-extrabold text-sm font-mono-num shrink-0">
-            QO
-          </div>
-          <div>
-            <h1 class="text-sm sm:text-base lg:text-lg font-extrabold tracking-wider"><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:#F25C1F;box-shadow:0 0 10px #F25C1F;margin-right:8px;"></span>QUALITYOPS <span style="color:#F25C1F">//</span> CORPORATE.FENIX.NINJA</h1>
-            <p class="text-[11px] text-slate-500 hidden sm:block">
-              Telemetría ejecutiva, AppSec, QA asistido por IA y gobernanza para equipos de ingeniería
-            </p>
-          </div>
+  <!-- CABECERA FIJA COMPACTA (<=64px estilo europa.fenix.ninja) -->
+  <header class="sticky top-0 z-40 border-b shadow-sm">
+    <div class="max-w-7xl mx-auto qops-header-bar">
+      <div class="flex items-center gap-2.5 min-w-0 shrink-0">
+        <div class="w-8 h-8 rounded-lg bg-slate-900 text-white flex items-center justify-center font-extrabold text-xs font-mono-num shrink-0">
+          QO
         </div>
-        <div class="flex items-center gap-2 self-end sm:self-auto">
-          <button id="btn-reset-all" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:bg-rose-50 hover:text-[#DC2626] hover:border-rose-200 text-[11px] font-semibold text-slate-600 transition-colors whitespace-nowrap">
-            Reiniciar mis datos
-          </button>
-        </div>
+        <h1 class="qops-brand-title"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#F25C1F;box-shadow:0 0 10px #F25C1F;margin-right:6px;"></span>QUALITYOPS <span style="color:#F25C1F">//</span> CORPORATE</h1>
       </div>
 
-      <!-- Navegación horizontal por 7 pestañas -->
-      <nav class="flex items-center gap-1 overflow-x-auto no-scrollbar" role="tablist" aria-label="Secciones principales">
-        <button class="nav-tab active px-3 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-[#2563EB]" data-tab="panorama" role="tab" aria-selected="true">1. Panorama 2026</button>
-        <button class="nav-tab px-3 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-[#2563EB]" data-tab="qa" role="tab" aria-selected="false">2. QA y Testing IA</button>
-        <button class="nav-tab px-3 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-[#2563EB]" data-tab="appsec" role="tab" aria-selected="false">3. Seguridad y AppSec</button>
-        <button class="nav-tab px-3 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-[#2563EB]" data-tab="convergencia" role="tab" aria-selected="false">4. Convergencia QualityOps</button>
-        <button class="nav-tab px-3 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-[#2563EB]" data-tab="labs" role="tab" aria-selected="false">5. Laboratorios y Calculadoras</button>
-        <button class="nav-tab px-3 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-[#2563EB]" data-tab="gobernanza" role="tab" aria-selected="false">6. Gobernanza y Auditoría IA</button>
-        <button class="nav-tab px-3 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-[#2563EB]" data-tab="prompts" role="tab" aria-selected="false">7. Prompts, Conceptos y Quiz</button>
+      <!-- Navegación horizontal en escritorio / drawer en <=1280px -->
+      <nav id="qops-nav" class="qops-nav-tabs no-scrollbar" role="tablist" aria-label="Secciones principales">
+        <button class="nav-tab active text-xs" data-tab="panorama" role="tab" aria-selected="true">1. Panorama</button>
+        <button class="nav-tab text-xs" data-tab="qa" role="tab" aria-selected="false">2. QA IA</button>
+        <button class="nav-tab text-xs" data-tab="appsec" role="tab" aria-selected="false">3. AppSec</button>
+        <button class="nav-tab text-xs" data-tab="convergencia" role="tab" aria-selected="false">4. QualityOps</button>
+        <button class="nav-tab text-xs" data-tab="labs" role="tab" aria-selected="false">5. Labs</button>
+        <button class="nav-tab text-xs" data-tab="gobernanza" role="tab" aria-selected="false">6. Gobernanza</button>
+        <button class="nav-tab text-xs" data-tab="prompts" role="tab" aria-selected="false">7. Prompts y Quiz</button>
       </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="btn-reset-all" class="qops-reset-btn" title="Reiniciar mis datos">↺</button>
+        <button id="mobile-menu-btn" type="button" class="qops-menu-toggle" aria-label="Abrir secciones" aria-expanded="false">
+          <span id="mobile-active-tab">1. Panorama</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -207,30 +203,15 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
         <blockquote class="card p-5 border-l-4 border-l-[#059669]">
           <p class="text-xs sm:text-sm text-slate-700 italic leading-relaxed">«La calidad ya no es un punto de control final; debe guiar el desarrollo impulsado por IA desde el principio junto con la seguridad.»</p>
-          <footer class="mt-10 border-t">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 text-xs flex flex-col sm:flex-row justify-between gap-3">
-      <div><strong style="color:#F2F2F0;">QualityOps 2026</strong> · <a href="https://corporate.fenix.ninja/" target="_blank" rel="noopener noreferrer" style="color:#F25C1F;text-decoration:none;">corporate.fenix.ninja</a></div>
-      <div>Simuladores y benchmarks orientativos para ingeniería, QA, AppSec y gobierno de IA.</div>
-    </div>
-  </footer>
+          <cite class="block not-italic mt-3 font-mono text-[11px] text-[#F25C1F]">— Principio QualityOps · Shift-Left</cite>
         </blockquote>
         <blockquote class="card p-5 border-l-4 border-l-[#2563EB]">
           <p class="text-xs sm:text-sm text-slate-700 italic leading-relaxed">«Despliega a la velocidad del testing. Adopta herramientas a la velocidad del cumplimiento normativo.»</p>
-          <footer class="mt-10 border-t">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 text-xs flex flex-col sm:flex-row justify-between gap-3">
-      <div><strong style="color:#F2F2F0;">QualityOps 2026</strong> · <a href="https://corporate.fenix.ninja/" target="_blank" rel="noopener noreferrer" style="color:#F25C1F;text-decoration:none;">corporate.fenix.ninja</a></div>
-      <div>Simuladores y benchmarks orientativos para ingeniería, QA, AppSec y gobierno de IA.</div>
-    </div>
-  </footer>
+          <cite class="block not-italic mt-3 font-mono text-[11px] text-[#F25C1F]">— Gobernanza &amp; Velocidad DORA</cite>
         </blockquote>
         <blockquote class="card p-5 border-l-4 border-l-[#D97706]">
           <p class="text-xs sm:text-sm text-slate-700 italic leading-relaxed">«La IA muestra lo que falla en QA: si la aplicas sobre una arquitectura inestable, amplifica las grietas del sistema.»</p>
-          <footer class="mt-10 border-t">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 text-xs flex flex-col sm:flex-row justify-between gap-3">
-      <div><strong style="color:#F2F2F0;">QualityOps 2026</strong> · <a href="https://corporate.fenix.ninja/" target="_blank" rel="noopener noreferrer" style="color:#F25C1F;text-decoration:none;">corporate.fenix.ninja</a></div>
-      <div>Simuladores y benchmarks orientativos para ingeniería, QA, AppSec y gobierno de IA.</div>
-    </div>
-  </footer>
+          <cite class="block not-italic mt-3 font-mono text-[11px] text-[#F25C1F]">— Criterio Cero Humo · fenix.ninja</cite>
         </blockquote>
       </div>
     </section>
@@ -817,6 +798,25 @@
   
   <script src="js/audio-data.js?v=20261217a"></script>
   <script src="js/audio-player.js?v=20261217a"></script>
-  <script src="js/app.js?v=20261218a"></script>
+  <script src="js/app.js?v=20261218b"></script>
+  <script>
+    (() => {
+      const btn = document.getElementById('mobile-menu-btn');
+      const nav = document.getElementById('qops-nav');
+      const lbl = document.getElementById('mobile-active-tab');
+      if (!btn || !nav) return;
+      btn.addEventListener('click', () => {
+        const open = nav.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', String(open));
+      });
+      nav.addEventListener('click', (e) => {
+        const tab = e.target.closest('.nav-tab');
+        if (!tab) return;
+        if (lbl) lbl.textContent = tab.textContent.trim();
+        nav.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    })();
+  </script>
 </body>
 </html>

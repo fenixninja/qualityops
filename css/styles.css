@@ -25,7 +25,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; background: var(--bg); }
+html { scroll-behavior: smooth; background: var(--bg); overflow-x: clip; font-size: clamp(14px, 0.16vw + 13.5px, 17px); }
 
 body {
   margin: 0;
@@ -37,7 +37,13 @@ body {
   color: var(--text) !important;
   font-family: var(--font-sans) !important;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+/* Contenedor fluido unificado fenix-shell (360px -> 2560x1440 / 4K) */
+.max-w-7xl {
+  max-width: min(1840px, 95vw) !important;
+  padding-inline: clamp(14px, 2.2vw, 40px) !important;
 }
 
 ::-webkit-scrollbar { width: 8px; height: 6px; }
@@ -449,4 +455,126 @@ input[type="range"].q-slider::-webkit-slider-thumb {
 .voice-transcript {
   font-size: 0.76rem; color: var(--text-muted); line-height: 1.5;
   padding: 0.65rem 0.8rem; border-radius: 8px; background: rgba(8, 8, 10, 0.7); border: 1px solid var(--border);
+}
+
+/* ==========================================================================
+   Header compacto (<=64px) + Drawer <=1280px + SVGs legibles en móvil + QHD
+   ========================================================================== */
+.qops-header-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 58px;
+  padding-block: 0.45rem;
+}
+
+.qops-brand-title {
+  margin: 0;
+  font-size: clamp(0.66rem, 0.9vw, 0.86rem) !important;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  white-space: nowrap;
+}
+
+.qops-nav-tabs {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  overflow-x: auto;
+  min-width: 0;
+}
+
+.qops-reset-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: rgba(242, 242, 240, 0.04);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.qops-reset-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+.qops-menu-toggle {
+  display: none;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.36rem 0.6rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-accent);
+  background: var(--accent-soft);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  cursor: pointer;
+  max-width: 44vw;
+}
+.qops-menu-toggle span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 1280px) {
+  .qops-menu-toggle { display: inline-flex; }
+  .qops-nav-tabs {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.35rem;
+    padding: 0.75rem clamp(14px, 2.2vw, 40px) 1rem;
+    background: rgba(12, 12, 14, 0.98);
+    border-bottom: 1px solid var(--border-accent);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.72);
+    z-index: 50;
+  }
+  .qops-nav-tabs.is-open { display: flex; }
+  .qops-nav-tabs .nav-tab { text-align: left; border-radius: 8px; padding: 0.55rem 0.85rem !important; }
+}
+
+@media (max-width: 1024px) {
+  [id^="chart-"], [id^="svg-"] {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  [id^="chart-"] svg, [id^="svg-"] svg {
+    min-width: 340px;
+    height: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .max-w-7xl { max-width: 100% !important; padding-inline: max(14px, env(safe-area-inset-left)) !important; }
+  .qops-brand-title { font-size: 0.64rem !important; letter-spacing: 0.04em; }
+  /* SVGs legibles en móvil dentro de contenedor con scroll táctil */
+  [id^="chart-"] svg, [id^="svg-"] svg {
+    min-width: 460px;
+    height: auto;
+  }
+  .overflow-x-auto::before {
+    content: '← desliza →';
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.64rem;
+    color: var(--accent);
+    margin-bottom: 0.35rem;
+    opacity: 0.82;
+  }
+}
+
+@media (min-width: 1600px) {
+  main.space-y-6 { gap: 1.75rem; }
 }
