@@ -337,8 +337,11 @@ input[type="range"].q-slider::-webkit-slider-thumb {
 @media (max-width: 900px) { .glossary-blocks { grid-template-columns: 1fr; } }
 
 /* Tooltip SVG */
+#tooltip,
 #svg-tooltip {
   position: fixed;
+  top: 0;
+  left: 0;
   pointer-events: none;
   z-index: 9999;
   background: #0F0F0F;
@@ -352,10 +355,16 @@ input[type="range"].q-slider::-webkit-slider-thumb {
   border: 1px solid var(--border-accent);
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65);
   opacity: 0;
+  visibility: hidden;
   transform: translateY(4px);
   transition: opacity 0.12s ease, transform 0.12s ease;
 }
-#svg-tooltip.visible { opacity: 1; transform: translateY(0); }
+#tooltip.visible,
+#svg-tooltip.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
 
 /* Ecosystem Bridge Cards */
 .bridge-card {
