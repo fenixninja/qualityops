@@ -204,8 +204,8 @@ pre {
   white-space: nowrap;
   font-family: var(--font-mono);
   color: var(--text-muted) !important;
-  border-radius: 999px;
-  padding: 0.48rem 0.85rem !important;
+  border-radius: 8px;
+  padding: 0.45rem 0.8rem !important;
   border: 1px solid transparent;
   transition: all 0.16s ease;
 }

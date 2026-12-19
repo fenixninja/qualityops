@@ -67,12 +67,12 @@ document.addEventListener('DOMContentLoaded', () => {
           const tipTxt = `<strong>${lbl}</strong><br>Valor: <b>${val.toFixed(1).replace('.', ',')}%</b>`;
           return `<g class="cursor-pointer" data-tip="${tipTxt.replace(/"/g, '&quot;')}">
             <text x="${lblW - 8}" y="${y + 14}" text-anchor="end" font-size="11" fill="#F2F2F0">${lbl.length > 30 ? lbl.slice(0, 29) + '…' : lbl}</text>
-            <rect x="${lblW}" y="${y + 3}" width="${barArea}" height="15" rx="4" fill="#F1F5F9" />
+            <rect x="${lblW}" y="${y + 3}" width="${barArea}" height="15" rx="4" fill="rgba(242,242,240,0.08)" />
             <rect x="${lblW}" y="${y + 3}" width="${bw}" height="15" rx="4" fill="${col}" />
-            <text x="${lblW + bw + 6}" y="${y + 14}" font-size="10.5" font-weight="700" font-family="JetBrains Mono, monospace" fill="#F2F2F0">${val.toFixed(1).replace('.', ',')}%</text>
+            <text x="${lblW + barArea + 8}" y="${y + 14}" font-size="10.5" font-weight="700" font-family="JetBrains Mono, monospace" fill="#F2F2F0">${val.toFixed(1).replace('.', ',')}%</text>
           </g>`;
         }).join('');
-        wrap.innerHTML = `<svg viewBox="0 0 ${w} ${h}" class="w-full h-auto">${rows}</svg>`;
+        wrap.innerHTML = `<svg viewBox="0 0 ${w} ${h}" class="w-full h-auto" style="max-width:760px;">${rows}</svg>`;
         bindTips(wrap);
       }
 
@@ -96,7 +96,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <text x="${x + bw / 2}" y="${h - pb + 26}" text-anchor="middle" font-size="9" fill="rgba(242,242,240,0.52)">${lbl.split(' ').slice(1).join(' ')}</text>
           </g>`;
         }).join('');
-        wrap.innerHTML = `<svg viewBox="0 0 ${w} ${h}" class="w-full h-auto">${bars}<line x1="${pl}" y1="${h - pb}" x2="${w - pr}" y2="${h - pb}" stroke="rgba(242,242,240,0.16)"/></svg>`;
+        wrap.innerHTML = `<svg viewBox="0 0 ${w} ${h}" class="w-full h-auto" style="max-width:640px;">${bars}<line x1="${pl}" y1="${h - pb}" x2="${w - pr}" y2="${h - pb}" stroke="rgba(242,242,240,0.16)"/></svg>`;
         bindTips(wrap);
       }
 
