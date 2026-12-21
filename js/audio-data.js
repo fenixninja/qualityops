@@ -1,4 +1,4 @@
-/* Guiones de Audio Briefing (eleven_v4 · español natural) para qualityops.corporate.fenix.ninja */
+/* Guiones de Audio Briefing (eleven_v4 · español natural) para qualityops.fenix.ninja */
 
 window.QOPS_AUDIO_DATA = {
   tabs: {
