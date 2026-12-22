@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-22",
+  "policy": {
+    "mode": "open-geo",
+    "no_cloaking": true,
+    "no_hidden_prompts": true,
+    "zero_exfiltration_mcp": true
+  },
+  "discovery_standards": [
+    "robots.txt",
+    "sitemap.xml",
+    "llms.txt",
+    "llms-full.txt",
+    "schema.org-jsonld",
+    "mcp"
+  ],
+  "name": "QualityOps 2026 — QA IA, DORA, RACI y Agentic AppSec",
+  "author": {
+    "name": "Fénix Ríos Benítez",
+    "handle": "fenix.ninja",
+    "url": "https://fenix.ninja/",
+    "github": "https://github.com/fenixninja",
+    "linkedin": "https://linkedin.com/in/fenixbinario",
+    "twitter": "https://twitter.com/fenixbinario"
+  },
+  "description": "Plataforma ejecutiva de QualityOps 2026: coste de falsos positivos y defectos, métricas DORA, matriz RACI, guardrails HITL, NHI y OWASP Top 10 LLM.",
+  "url": "https://qualityops.fenix.ninja/",
+  "llms_txt": "https://qualityops.fenix.ninja/llms.txt",
+  "llms_full_txt": "https://qualityops.fenix.ninja/llms-full.txt",
+  "mcp_server": {
+    "id": "corporate-ai-mcp",
+    "repository": "https://github.com/fenixninja/corporate-ai-mcp",
+    "command": "npx -y github:fenixninja/corporate-ai-mcp",
+    "transport": "stdio"
+  }
+}
