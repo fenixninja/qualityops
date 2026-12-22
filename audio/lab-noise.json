@@ -1,0 +1,161 @@
+{
+  "text": "Cada falsa alarma le roba minutos preciosos a tu mejor gente, y esos no vuelven. Mueve las barras con tus alertas mensuales y mira cuánto presupuesto quemas limpiando humo al año.",
+  "duration": 11.84,
+  "words": [
+    {
+      "word": "Cada",
+      "start": 0.069,
+      "end": 0.24
+    },
+    {
+      "word": "falsa",
+      "start": 0.4,
+      "end": 0.72
+    },
+    {
+      "word": "alarma",
+      "start": 0.84,
+      "end": 1.12
+    },
+    {
+      "word": "le",
+      "start": 1.2,
+      "end": 1.28
+    },
+    {
+      "word": "roba",
+      "start": 1.32,
+      "end": 1.52
+    },
+    {
+      "word": "minutos",
+      "start": 1.6,
+      "end": 2.08
+    },
+    {
+      "word": "preciosos",
+      "start": 2.2,
+      "end": 2.64
+    },
+    {
+      "word": "a",
+      "start": 2.68,
+      "end": 2.72
+    },
+    {
+      "word": "tu",
+      "start": 2.8,
+      "end": 2.88
+    },
+    {
+      "word": "mejor",
+      "start": 2.96,
+      "end": 3.2
+    },
+    {
+      "word": "gente,",
+      "start": 3.28,
+      "end": 4.0
+    },
+    {
+      "word": "y",
+      "start": 4.08,
+      "end": 4.16
+    },
+    {
+      "word": "esos",
+      "start": 4.24,
+      "end": 4.64
+    },
+    {
+      "word": "no",
+      "start": 4.8,
+      "end": 4.96
+    },
+    {
+      "word": "vuelven.",
+      "start": 5.04,
+      "end": 5.52
+    },
+    {
+      "word": "Mueve",
+      "start": 6.08,
+      "end": 6.32
+    },
+    {
+      "word": "las",
+      "start": 6.4,
+      "end": 6.48
+    },
+    {
+      "word": "barras",
+      "start": 6.56,
+      "end": 6.88
+    },
+    {
+      "word": "con",
+      "start": 6.96,
+      "end": 7.04
+    },
+    {
+      "word": "tus",
+      "start": 7.08,
+      "end": 7.2
+    },
+    {
+      "word": "alertas",
+      "start": 7.36,
+      "end": 7.6
+    },
+    {
+      "word": "mensuales",
+      "start": 7.68,
+      "end": 8.24
+    },
+    {
+      "word": "y",
+      "start": 8.4,
+      "end": 8.48
+    },
+    {
+      "word": "mira",
+      "start": 8.56,
+      "end": 8.8
+    },
+    {
+      "word": "cuánto",
+      "start": 8.88,
+      "end": 9.28
+    },
+    {
+      "word": "presupuesto",
+      "start": 9.4,
+      "end": 9.92
+    },
+    {
+      "word": "quemas",
+      "start": 9.96,
+      "end": 10.24
+    },
+    {
+      "word": "limpiando",
+      "start": 10.32,
+      "end": 10.8
+    },
+    {
+      "word": "humo",
+      "start": 10.88,
+      "end": 11.08
+    },
+    {
+      "word": "al",
+      "start": 11.12,
+      "end": 11.2
+    },
+    {
+      "word": "año.",
+      "start": 11.28,
+      "end": 11.84
+    }
+  ]
+}

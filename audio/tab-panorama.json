@@ -1,0 +1,321 @@
+{
+  "text": "Cuando más de la mitad del código ya nace con ayuda de la inteligencia artificial, ¿de verdad siguen valiendo las pruebas de hace cinco años? Spoiler: no. Aquí tienes la foto real del sector: entregas cada vez más rápidas, casi la mitad de las alertas convertidas en ruido puro y equipos sin hablarse. Elige tu rol arriba y mira tus cuatro acciones inmediatas.",
+  "duration": 22.08,
+  "words": [
+    {
+      "word": "Cuando",
+      "start": 0.067,
+      "end": 0.32
+    },
+    {
+      "word": "más",
+      "start": 0.4,
+      "end": 0.56
+    },
+    {
+      "word": "de",
+      "start": 0.6,
+      "end": 0.64
+    },
+    {
+      "word": "la",
+      "start": 0.72,
+      "end": 0.76
+    },
+    {
+      "word": "mitad",
+      "start": 0.8,
+      "end": 1.04
+    },
+    {
+      "word": "del",
+      "start": 1.12,
+      "end": 1.2
+    },
+    {
+      "word": "código",
+      "start": 1.36,
+      "end": 1.68
+    },
+    {
+      "word": "ya",
+      "start": 1.76,
+      "end": 1.92
+    },
+    {
+      "word": "nace",
+      "start": 2.0,
+      "end": 2.24
+    },
+    {
+      "word": "con",
+      "start": 2.32,
+      "end": 2.4
+    },
+    {
+      "word": "ayuda",
+      "start": 2.48,
+      "end": 2.72
+    },
+    {
+      "word": "de",
+      "start": 2.8,
+      "end": 2.88
+    },
+    {
+      "word": "la",
+      "start": 2.92,
+      "end": 2.96
+    },
+    {
+      "word": "inteligencia",
+      "start": 3.04,
+      "end": 3.52
+    },
+    {
+      "word": "artificial,",
+      "start": 3.6,
+      "end": 4.48
+    },
+    {
+      "word": "¿de",
+      "start": 4.8,
+      "end": 4.88
+    },
+    {
+      "word": "verdad",
+      "start": 4.96,
+      "end": 5.28
+    },
+    {
+      "word": "siguen",
+      "start": 5.36,
+      "end": 5.6
+    },
+    {
+      "word": "valiendo",
+      "start": 5.68,
+      "end": 6.0
+    },
+    {
+      "word": "las",
+      "start": 6.08,
+      "end": 6.16
+    },
+    {
+      "word": "pruebas",
+      "start": 6.24,
+      "end": 6.56
+    },
+    {
+      "word": "de",
+      "start": 6.6,
+      "end": 6.64
+    },
+    {
+      "word": "hace",
+      "start": 6.68,
+      "end": 6.88
+    },
+    {
+      "word": "cinco",
+      "start": 6.96,
+      "end": 7.12
+    },
+    {
+      "word": "años?",
+      "start": 7.28,
+      "end": 7.8
+    },
+    {
+      "word": "Spoiler:",
+      "start": 8.467,
+      "end": 8.8
+    },
+    {
+      "word": "no.",
+      "start": 9.04,
+      "end": 9.48
+    },
+    {
+      "word": "Aquí",
+      "start": 9.76,
+      "end": 9.96
+    },
+    {
+      "word": "tienes",
+      "start": 10.0,
+      "end": 10.24
+    },
+    {
+      "word": "la",
+      "start": 10.32,
+      "end": 10.4
+    },
+    {
+      "word": "foto",
+      "start": 10.48,
+      "end": 10.72
+    },
+    {
+      "word": "real",
+      "start": 10.84,
+      "end": 10.96
+    },
+    {
+      "word": "del",
+      "start": 11.04,
+      "end": 11.12
+    },
+    {
+      "word": "sector:",
+      "start": 11.32,
+      "end": 11.92
+    },
+    {
+      "word": "entregas",
+      "start": 12.04,
+      "end": 12.56
+    },
+    {
+      "word": "cada",
+      "start": 12.64,
+      "end": 12.88
+    },
+    {
+      "word": "vez",
+      "start": 12.96,
+      "end": 13.04
+    },
+    {
+      "word": "más",
+      "start": 13.12,
+      "end": 13.2
+    },
+    {
+      "word": "rápidas,",
+      "start": 13.28,
+      "end": 14.0
+    },
+    {
+      "word": "casi",
+      "start": 14.08,
+      "end": 14.24
+    },
+    {
+      "word": "la",
+      "start": 14.28,
+      "end": 14.32
+    },
+    {
+      "word": "mitad",
+      "start": 14.4,
+      "end": 14.64
+    },
+    {
+      "word": "de",
+      "start": 14.68,
+      "end": 14.72
+    },
+    {
+      "word": "las",
+      "start": 14.8,
+      "end": 14.88
+    },
+    {
+      "word": "alertas",
+      "start": 15.04,
+      "end": 15.28
+    },
+    {
+      "word": "convertidas",
+      "start": 15.36,
+      "end": 15.92
+    },
+    {
+      "word": "en",
+      "start": 16.0,
+      "end": 16.08
+    },
+    {
+      "word": "ruido",
+      "start": 16.12,
+      "end": 16.4
+    },
+    {
+      "word": "puro",
+      "start": 16.48,
+      "end": 16.72
+    },
+    {
+      "word": "y",
+      "start": 16.96,
+      "end": 17.0
+    },
+    {
+      "word": "equipos",
+      "start": 17.04,
+      "end": 17.52
+    },
+    {
+      "word": "sin",
+      "start": 17.6,
+      "end": 17.68
+    },
+    {
+      "word": "hablarse.",
+      "start": 17.76,
+      "end": 18.44
+    },
+    {
+      "word": "Elige",
+      "start": 18.853,
+      "end": 19.04
+    },
+    {
+      "word": "tu",
+      "start": 19.12,
+      "end": 19.2
+    },
+    {
+      "word": "rol",
+      "start": 19.28,
+      "end": 19.36
+    },
+    {
+      "word": "arriba",
+      "start": 19.44,
+      "end": 19.92
+    },
+    {
+      "word": "y",
+      "start": 19.96,
+      "end": 20.0
+    },
+    {
+      "word": "mira",
+      "start": 20.08,
+      "end": 20.24
+    },
+    {
+      "word": "tus",
+      "start": 20.32,
+      "end": 20.56
+    },
+    {
+      "word": "cuatro",
+      "start": 20.6,
+      "end": 20.8
+    },
+    {
+      "word": "acciones",
+      "start": 21.0,
+      "end": 21.2
+    },
+    {
+      "word": "inmediatas.",
+      "start": 21.28,
+      "end": 22.08
+    }
+  ]
+}

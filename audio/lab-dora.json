@@ -1,0 +1,131 @@
+{
+  "text": "Correr mucho para estrellarse cada viernes no cuenta como agilidad. Combina frecuencia de entregas, tiempos, tasa de fallos y recuperación para ver tu nivel real.",
+  "duration": 10.24,
+  "words": [
+    {
+      "word": "Correr",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "word": "mucho",
+      "start": 0.48,
+      "end": 0.8
+    },
+    {
+      "word": "para",
+      "start": 0.88,
+      "end": 0.96
+    },
+    {
+      "word": "estrellarse",
+      "start": 1.04,
+      "end": 1.52
+    },
+    {
+      "word": "cada",
+      "start": 1.56,
+      "end": 1.76
+    },
+    {
+      "word": "viernes",
+      "start": 1.84,
+      "end": 2.32
+    },
+    {
+      "word": "no",
+      "start": 2.48,
+      "end": 2.56
+    },
+    {
+      "word": "cuenta",
+      "start": 2.72,
+      "end": 3.04
+    },
+    {
+      "word": "como",
+      "start": 3.12,
+      "end": 3.2
+    },
+    {
+      "word": "agilidad.",
+      "start": 3.28,
+      "end": 4.08
+    },
+    {
+      "word": "Combina",
+      "start": 4.4,
+      "end": 4.72
+    },
+    {
+      "word": "frecuencia",
+      "start": 4.8,
+      "end": 5.2
+    },
+    {
+      "word": "de",
+      "start": 5.28,
+      "end": 5.32
+    },
+    {
+      "word": "entregas,",
+      "start": 5.36,
+      "end": 6.08
+    },
+    {
+      "word": "tiempos,",
+      "start": 6.16,
+      "end": 6.88
+    },
+    {
+      "word": "tasa",
+      "start": 6.96,
+      "end": 7.2
+    },
+    {
+      "word": "de",
+      "start": 7.28,
+      "end": 7.36
+    },
+    {
+      "word": "fallos",
+      "start": 7.44,
+      "end": 7.76
+    },
+    {
+      "word": "y",
+      "start": 7.84,
+      "end": 7.88
+    },
+    {
+      "word": "recuperación",
+      "start": 7.92,
+      "end": 8.72
+    },
+    {
+      "word": "para",
+      "start": 8.8,
+      "end": 8.96
+    },
+    {
+      "word": "ver",
+      "start": 9.04,
+      "end": 9.12
+    },
+    {
+      "word": "tu",
+      "start": 9.2,
+      "end": 9.28
+    },
+    {
+      "word": "nivel",
+      "start": 9.36,
+      "end": 9.6
+    },
+    {
+      "word": "real.",
+      "start": 9.8,
+      "end": 10.24
+    }
+  ]
+}

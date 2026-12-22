@@ -1,0 +1,256 @@
+{
+  "text": "Si la mitad de tus alertas de seguridad son falsas alarmas, al final nadie abre ni las que importan de verdad. Pura naturaleza humana. Priorizar lo que de verdad se puede explotar, cerrar puertas olvidadas y pensar en amenazas desde el diseño vale mucho más que comprar otro escáner gritón.",
+  "duration": 17.76,
+  "words": [
+    {
+      "word": "Si",
+      "start": 0.16,
+      "end": 0.24
+    },
+    {
+      "word": "la",
+      "start": 0.32,
+      "end": 0.36
+    },
+    {
+      "word": "mitad",
+      "start": 0.4,
+      "end": 0.72
+    },
+    {
+      "word": "de",
+      "start": 0.76,
+      "end": 0.8
+    },
+    {
+      "word": "tus",
+      "start": 0.88,
+      "end": 1.04
+    },
+    {
+      "word": "alertas",
+      "start": 1.2,
+      "end": 1.44
+    },
+    {
+      "word": "de",
+      "start": 1.48,
+      "end": 1.52
+    },
+    {
+      "word": "seguridad",
+      "start": 1.6,
+      "end": 2.08
+    },
+    {
+      "word": "son",
+      "start": 2.2,
+      "end": 2.32
+    },
+    {
+      "word": "falsas",
+      "start": 2.4,
+      "end": 2.8
+    },
+    {
+      "word": "alarmas,",
+      "start": 2.96,
+      "end": 3.68
+    },
+    {
+      "word": "al",
+      "start": 3.76,
+      "end": 3.84
+    },
+    {
+      "word": "final",
+      "start": 3.92,
+      "end": 4.24
+    },
+    {
+      "word": "nadie",
+      "start": 4.32,
+      "end": 4.64
+    },
+    {
+      "word": "abre",
+      "start": 4.72,
+      "end": 4.96
+    },
+    {
+      "word": "ni",
+      "start": 5.0,
+      "end": 5.04
+    },
+    {
+      "word": "las",
+      "start": 5.12,
+      "end": 5.28
+    },
+    {
+      "word": "que",
+      "start": 5.32,
+      "end": 5.36
+    },
+    {
+      "word": "importan",
+      "start": 5.44,
+      "end": 5.84
+    },
+    {
+      "word": "de",
+      "start": 5.92,
+      "end": 5.96
+    },
+    {
+      "word": "verdad.",
+      "start": 6.0,
+      "end": 6.6
+    },
+    {
+      "word": "Pura",
+      "start": 6.88,
+      "end": 7.12
+    },
+    {
+      "word": "naturaleza",
+      "start": 7.2,
+      "end": 7.76
+    },
+    {
+      "word": "humana.",
+      "start": 7.84,
+      "end": 8.44
+    },
+    {
+      "word": "Priorizar",
+      "start": 8.92,
+      "end": 9.2
+    },
+    {
+      "word": "lo",
+      "start": 9.28,
+      "end": 9.36
+    },
+    {
+      "word": "que",
+      "start": 9.4,
+      "end": 9.44
+    },
+    {
+      "word": "de",
+      "start": 9.48,
+      "end": 9.52
+    },
+    {
+      "word": "verdad",
+      "start": 9.6,
+      "end": 9.92
+    },
+    {
+      "word": "se",
+      "start": 10.0,
+      "end": 10.08
+    },
+    {
+      "word": "puede",
+      "start": 10.16,
+      "end": 10.32
+    },
+    {
+      "word": "explotar,",
+      "start": 10.4,
+      "end": 11.12
+    },
+    {
+      "word": "cerrar",
+      "start": 11.24,
+      "end": 11.52
+    },
+    {
+      "word": "puertas",
+      "start": 11.56,
+      "end": 11.84
+    },
+    {
+      "word": "olvidadas",
+      "start": 11.92,
+      "end": 12.48
+    },
+    {
+      "word": "y",
+      "start": 12.64,
+      "end": 12.72
+    },
+    {
+      "word": "pensar",
+      "start": 12.8,
+      "end": 13.12
+    },
+    {
+      "word": "en",
+      "start": 13.2,
+      "end": 13.28
+    },
+    {
+      "word": "amenazas",
+      "start": 13.4,
+      "end": 13.76
+    },
+    {
+      "word": "desde",
+      "start": 13.84,
+      "end": 14.08
+    },
+    {
+      "word": "el",
+      "start": 14.12,
+      "end": 14.16
+    },
+    {
+      "word": "diseño",
+      "start": 14.2,
+      "end": 14.64
+    },
+    {
+      "word": "vale",
+      "start": 14.88,
+      "end": 15.2
+    },
+    {
+      "word": "mucho",
+      "start": 15.28,
+      "end": 15.6
+    },
+    {
+      "word": "más",
+      "start": 15.68,
+      "end": 15.84
+    },
+    {
+      "word": "que",
+      "start": 15.92,
+      "end": 16.0
+    },
+    {
+      "word": "comprar",
+      "start": 16.08,
+      "end": 16.4
+    },
+    {
+      "word": "otro",
+      "start": 16.48,
+      "end": 16.64
+    },
+    {
+      "word": "escáner",
+      "start": 16.72,
+      "end": 17.04
+    },
+    {
+      "word": "gritón.",
+      "start": 17.08,
+      "end": 17.76
+    }
+  ]
+}

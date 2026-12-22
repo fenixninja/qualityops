@@ -1,0 +1,226 @@
+{
+  "text": "Un agente que revisa código o propone parches necesita un vigilante fuera del propio modelo. Porque dejar que el zorro cuide el gallinero nunca ha salido bien. Inspecciona registros firmados, practica aprobaciones humanas y repasa los ocho riesgos críticos antes de abrir a clientes.",
+  "duration": 17.6,
+  "words": [
+    {
+      "word": "Un",
+      "start": 0.137,
+      "end": 0.16
+    },
+    {
+      "word": "agente",
+      "start": 0.24,
+      "end": 0.56
+    },
+    {
+      "word": "que",
+      "start": 0.6,
+      "end": 0.64
+    },
+    {
+      "word": "revisa",
+      "start": 0.72,
+      "end": 1.04
+    },
+    {
+      "word": "código",
+      "start": 1.12,
+      "end": 1.6
+    },
+    {
+      "word": "o",
+      "start": 1.68,
+      "end": 1.76
+    },
+    {
+      "word": "propone",
+      "start": 1.84,
+      "end": 2.16
+    },
+    {
+      "word": "parches",
+      "start": 2.24,
+      "end": 2.8
+    },
+    {
+      "word": "necesita",
+      "start": 2.88,
+      "end": 3.36
+    },
+    {
+      "word": "un",
+      "start": 3.4,
+      "end": 3.44
+    },
+    {
+      "word": "vigilante",
+      "start": 3.52,
+      "end": 4.08
+    },
+    {
+      "word": "fuera",
+      "start": 4.16,
+      "end": 4.4
+    },
+    {
+      "word": "del",
+      "start": 4.48,
+      "end": 4.64
+    },
+    {
+      "word": "propio",
+      "start": 4.72,
+      "end": 4.88
+    },
+    {
+      "word": "modelo.",
+      "start": 4.96,
+      "end": 5.56
+    },
+    {
+      "word": "Porque",
+      "start": 6.04,
+      "end": 6.24
+    },
+    {
+      "word": "dejar",
+      "start": 6.32,
+      "end": 6.56
+    },
+    {
+      "word": "que",
+      "start": 6.64,
+      "end": 6.68
+    },
+    {
+      "word": "el",
+      "start": 6.72,
+      "end": 6.76
+    },
+    {
+      "word": "zorro",
+      "start": 6.8,
+      "end": 7.12
+    },
+    {
+      "word": "cuide",
+      "start": 7.2,
+      "end": 7.36
+    },
+    {
+      "word": "el",
+      "start": 7.4,
+      "end": 7.44
+    },
+    {
+      "word": "gallinero",
+      "start": 7.52,
+      "end": 8.16
+    },
+    {
+      "word": "nunca",
+      "start": 8.24,
+      "end": 8.56
+    },
+    {
+      "word": "ha",
+      "start": 8.6,
+      "end": 8.64
+    },
+    {
+      "word": "salido",
+      "start": 8.72,
+      "end": 8.96
+    },
+    {
+      "word": "bien.",
+      "start": 9.04,
+      "end": 9.56
+    },
+    {
+      "word": "Inspecciona",
+      "start": 9.92,
+      "end": 10.48
+    },
+    {
+      "word": "registros",
+      "start": 10.68,
+      "end": 11.04
+    },
+    {
+      "word": "firmados,",
+      "start": 11.2,
+      "end": 11.92
+    },
+    {
+      "word": "practica",
+      "start": 11.96,
+      "end": 12.4
+    },
+    {
+      "word": "aprobaciones",
+      "start": 12.48,
+      "end": 13.04
+    },
+    {
+      "word": "humanas",
+      "start": 13.2,
+      "end": 13.76
+    },
+    {
+      "word": "y",
+      "start": 13.8,
+      "end": 13.84
+    },
+    {
+      "word": "repasa",
+      "start": 13.92,
+      "end": 14.32
+    },
+    {
+      "word": "los",
+      "start": 14.44,
+      "end": 14.56
+    },
+    {
+      "word": "ocho",
+      "start": 14.64,
+      "end": 14.88
+    },
+    {
+      "word": "riesgos",
+      "start": 14.96,
+      "end": 15.36
+    },
+    {
+      "word": "críticos",
+      "start": 15.44,
+      "end": 15.92
+    },
+    {
+      "word": "antes",
+      "start": 16.0,
+      "end": 16.32
+    },
+    {
+      "word": "de",
+      "start": 16.36,
+      "end": 16.4
+    },
+    {
+      "word": "abrir",
+      "start": 16.44,
+      "end": 16.64
+    },
+    {
+      "word": "a",
+      "start": 16.68,
+      "end": 16.72
+    },
+    {
+      "word": "clientes.",
+      "start": 17.0,
+      "end": 17.6
+    }
+  ]
+}

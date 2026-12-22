@@ -1,0 +1,256 @@
+{
+  "text": "Escribir código tres veces más rápido sin revisar tus pruebas es como pisar el acelerador con los frenos gastados. Aquí ves por qué las pruebas frágiles se rompen cada dos por tres y cómo las especificaciones claras y las pruebas de contrato te devuelven el volante antes de fusionar nada.",
+  "duration": 16.56,
+  "words": [
+    {
+      "word": "Escribir",
+      "start": 0.137,
+      "end": 0.48
+    },
+    {
+      "word": "código",
+      "start": 0.56,
+      "end": 0.88
+    },
+    {
+      "word": "tres",
+      "start": 1.04,
+      "end": 1.2
+    },
+    {
+      "word": "veces",
+      "start": 1.28,
+      "end": 1.6
+    },
+    {
+      "word": "más",
+      "start": 1.68,
+      "end": 1.84
+    },
+    {
+      "word": "rápido",
+      "start": 1.92,
+      "end": 2.24
+    },
+    {
+      "word": "sin",
+      "start": 2.32,
+      "end": 2.48
+    },
+    {
+      "word": "revisar",
+      "start": 2.56,
+      "end": 2.88
+    },
+    {
+      "word": "tus",
+      "start": 2.92,
+      "end": 3.12
+    },
+    {
+      "word": "pruebas",
+      "start": 3.16,
+      "end": 3.6
+    },
+    {
+      "word": "es",
+      "start": 3.68,
+      "end": 3.84
+    },
+    {
+      "word": "como",
+      "start": 3.92,
+      "end": 4.08
+    },
+    {
+      "word": "pisar",
+      "start": 4.16,
+      "end": 4.4
+    },
+    {
+      "word": "el",
+      "start": 4.48,
+      "end": 4.56
+    },
+    {
+      "word": "acelerador",
+      "start": 4.64,
+      "end": 5.12
+    },
+    {
+      "word": "con",
+      "start": 5.2,
+      "end": 5.28
+    },
+    {
+      "word": "los",
+      "start": 5.36,
+      "end": 5.44
+    },
+    {
+      "word": "frenos",
+      "start": 5.48,
+      "end": 5.76
+    },
+    {
+      "word": "gastados.",
+      "start": 5.84,
+      "end": 6.6
+    },
+    {
+      "word": "Aquí",
+      "start": 7.0,
+      "end": 7.08
+    },
+    {
+      "word": "ves",
+      "start": 7.12,
+      "end": 7.28
+    },
+    {
+      "word": "por",
+      "start": 7.36,
+      "end": 7.52
+    },
+    {
+      "word": "qué",
+      "start": 7.56,
+      "end": 7.6
+    },
+    {
+      "word": "las",
+      "start": 7.68,
+      "end": 7.76
+    },
+    {
+      "word": "pruebas",
+      "start": 7.84,
+      "end": 8.08
+    },
+    {
+      "word": "frágiles",
+      "start": 8.16,
+      "end": 8.64
+    },
+    {
+      "word": "se",
+      "start": 8.72,
+      "end": 8.8
+    },
+    {
+      "word": "rompen",
+      "start": 8.88,
+      "end": 9.2
+    },
+    {
+      "word": "cada",
+      "start": 9.28,
+      "end": 9.44
+    },
+    {
+      "word": "dos",
+      "start": 9.52,
+      "end": 9.6
+    },
+    {
+      "word": "por",
+      "start": 9.68,
+      "end": 9.84
+    },
+    {
+      "word": "tres",
+      "start": 10.0,
+      "end": 10.16
+    },
+    {
+      "word": "y",
+      "start": 10.32,
+      "end": 10.48
+    },
+    {
+      "word": "cómo",
+      "start": 10.56,
+      "end": 10.72
+    },
+    {
+      "word": "las",
+      "start": 10.8,
+      "end": 10.96
+    },
+    {
+      "word": "especificaciones",
+      "start": 11.04,
+      "end": 11.84
+    },
+    {
+      "word": "claras",
+      "start": 11.92,
+      "end": 12.32
+    },
+    {
+      "word": "y",
+      "start": 12.4,
+      "end": 12.44
+    },
+    {
+      "word": "las",
+      "start": 12.48,
+      "end": 12.64
+    },
+    {
+      "word": "pruebas",
+      "start": 12.72,
+      "end": 12.96
+    },
+    {
+      "word": "de",
+      "start": 13.0,
+      "end": 13.04
+    },
+    {
+      "word": "contrato",
+      "start": 13.12,
+      "end": 13.68
+    },
+    {
+      "word": "te",
+      "start": 13.76,
+      "end": 13.84
+    },
+    {
+      "word": "devuelven",
+      "start": 13.96,
+      "end": 14.32
+    },
+    {
+      "word": "el",
+      "start": 14.36,
+      "end": 14.4
+    },
+    {
+      "word": "volante",
+      "start": 14.48,
+      "end": 14.96
+    },
+    {
+      "word": "antes",
+      "start": 15.04,
+      "end": 15.36
+    },
+    {
+      "word": "de",
+      "start": 15.44,
+      "end": 15.52
+    },
+    {
+      "word": "fusionar",
+      "start": 15.68,
+      "end": 15.92
+    },
+    {
+      "word": "nada.",
+      "start": 16.0,
+      "end": 16.56
+    }
+  ]
+}
