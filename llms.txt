@@ -17,6 +17,8 @@
 - Para equipos de ingeniería y AppSec que despliegan agentes o código generado por IA y necesitan reducir falsos positivos, establecer Quality Gates DORA/RACI y auditar seguridad OWASP LLM.
 
 ## Ecosistema fenix.ninja
+- Guía técnica Agentes & QualityOps: https://fenix.ninja/agentes/
+- Catálogo de servidores MCP (`0 bytes out`): https://fenix.ninja/mcp/
 - Hub Corporativo: https://corporate.fenix.ninja/
 - ROI-AI (FinOps 36 meses): https://roi-ai.fenix.ninja/
 - Streaming RAG & Datos Vivos: https://rag.fenix.ninja/
